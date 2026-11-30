@@ -30,7 +30,7 @@ export default function useControllableSoftTrim<A extends unknown[] = []>(softTr
   
   useEffect(() => {
     if (!isEqualAfterTrim(controllableValue, stateValue)) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
+      // eslint-disable-next-line @eslint-react/set-state-in-effect
       setStateValue(controllableValue);
     }
   }, [stateValue, controllableValue, setStateValue]);

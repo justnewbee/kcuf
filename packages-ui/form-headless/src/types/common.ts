@@ -1,5 +1,5 @@
 import {
-  ReactElement
+  ReactNode
 } from 'react';
 
 // export interface IFormItemLabelProps {
@@ -10,10 +10,9 @@ import {
 
 export interface IFormItemProps {
   key?: string;
-  // TODO 改成 ReactNode
-  label?: string | ReactElement; // | IFormItemLabelProps;
-  content: string | ReactElement;
-  help?: string | ReactElement;
+  label?: ReactNode;
+  content: ReactNode;
+  help?: ReactNode;
 }
 
 export type TFormItem = IFormItemProps | null;

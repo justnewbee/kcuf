@@ -53,13 +53,12 @@ export default function PromiseViewer({
   
   useEffect(() => {
     if (!promise) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
-      setStateResult(DEFAULT_RESULT);
+      setStateResult(DEFAULT_RESULT); // eslint-disable-line @eslint-react/set-state-in-effect
       
       return;
     }
     
-    setStateResult({
+    setStateResult({ // eslint-disable-line @eslint-react/set-state-in-effect
       loading: ELoading.LOADING,
       result: null
     });

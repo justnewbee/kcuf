@@ -40,7 +40,7 @@ export default function TestApi({
   
   useEffect(() => {
     if (auto && !disabled) {
-      handleTest(); // eslint-disable-line react-hooks/set-state-in-effect
+      handleTest(); // eslint-disable-line @eslint-react/set-state-in-effect
     }
   }, [auto, disabled, handleTest]);
   
