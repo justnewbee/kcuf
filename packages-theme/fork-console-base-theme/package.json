@@ -33,7 +33,7 @@
     "babel-plugin-react-compiler": "^1.0.0",
     "babel-plugin-styled-components": "^2.4.0",
     "react": "^19.3.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "styled-components": "^6.7.0",
     "typescript": "^6.0.3"
   },

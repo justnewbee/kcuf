@@ -20,16 +20,12 @@ export default function formatDateFallback(d: Date, format = 'YYYY-MM-DD HH:mm:s
     S: d.getMilliseconds()
   };
   let pattern = format;
-  
-  if (/(Y+)/.test(pattern)) {
-    pattern = pattern.replace(RegExp.$1, `${d.getFullYear()}`.substring(4 - RegExp.$1.length));
-  }
-  
+
+  pattern = pattern.replace(/(Y+)/, m => `${d.getFullYear()}`.substring(4 - m.length));
+
   _forEach(o, (v: number, k: string) => {
-    if (new RegExp(`(${k})`).test(pattern)) {
-      pattern = pattern.replace(RegExp.$1, RegExp.$1.length === 1 ? `${v}` : `00${v}`.substring(`${v}`.length));
-    }
+    pattern = pattern.replace(new RegExp(`(${k})`), m => m.length === 1 ? `${v}` : `00${v}`.substring(`${v}`.length));
   });
-  
+
   return pattern;
 }

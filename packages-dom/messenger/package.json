@@ -37,8 +37,8 @@
     "@kcuf/ts-config": "workspace:^",
     "@types/lodash": "^4.17.28",
     "@vitest/coverage-v8": "^5.1.2",
-    "jsdom": "^31.0.1",
-    "rimraf": "^6.1.4",
+    "jsdom": "^31.3.0",
+    "rimraf": "^6.1.5",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },

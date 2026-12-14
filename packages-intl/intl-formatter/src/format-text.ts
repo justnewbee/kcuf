@@ -3,7 +3,7 @@
  */
 export default function formatText<V extends object>(text: string, values?: V, escapeValues?: boolean): string {
   return text.replace(/\\?{([^}]+)}/g, (match: string, k: string) => {
-    if (match.charAt(0) === '\\') {
+    if (match.startsWith('\\')) {
       return match.slice(1);
     }
     
@@ -17,6 +17,6 @@ export default function formatText<V extends object>(text: string, values?: V, e
       return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
     
-    return String(value);
+    return String(value); // eslint-disable-line @typescript-eslint/no-base-to-string
   });
 }

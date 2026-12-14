@@ -17,7 +17,7 @@
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-util/intl-formatter",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-intl/intl-formatter",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -35,7 +35,7 @@
     "@kcuf/ts-config": "workspace:^",
     "@types/lodash": "^4.17.28",
     "@vitest/coverage-v8": "^5.1.2",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
