@@ -1,12 +1,13 @@
 import {
   describe,
   test,
-  expect
+  expect,
+  vi
 } from 'vitest';
 
 import intlFactory from '../src';
 
-describe('intlFactory(messagesMap, locale?, defaultLocale?): TIntlT', () => {
+describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   const messagesMap = {
     'en-US': {
       greeting: 'Hello, {name}!',
@@ -92,5 +93,32 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): TIntlT', () => {
       name: 'World'
     })).toBe('Hello, World!');
     expect(t('farewell')).toBe('Bye');
+  });
+
+  test('exposes IntlShape members on the returned function', () => {
+    const t = intlFactory(messagesMap, 'zh-CN');
+
+    expect(typeof t).toBe('function');
+    expect(t.locale).toBe('zh-CN');
+    expect(t.defaultLocale).toBe('en-US');
+    expect(t.formatNumber(1234.5)).toBe('1,234.5');
+    expect(typeof t.formatDate).toBe('function');
+  });
+
+  test('does not expose formatMessage or $t', () => {
+    const t = intlFactory(messagesMap, 'zh-CN');
+
+    expect('formatMessage' in t).toBe(false);
+    expect('$t' in t).toBe(false);
+  });
+
+  test('falls back to the key itself when the message does not exist', () => {
+    const t = intlFactory(messagesMap, 'zh-CN');
+    const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+
+    expect(t('missing' as never)).toBe('missing');
+    expect(errorSpy).toHaveBeenCalled();
+
+    errorSpy.mockRestore();
   });
 });
