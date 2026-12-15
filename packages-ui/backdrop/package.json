@@ -35,7 +35,7 @@
     "@storybook/addon-docs": "^11.0.5",
     "@storybook/addon-links": "^11.0.5",
     "@storybook/react-vite": "^11.0.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "babel-plugin-styled-components": "^2.4.0",

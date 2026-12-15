@@ -28,7 +28,7 @@ const OPTIONS_DATE: Intl.DateTimeFormatOptions = {
  * - Chrome: 2021年9月12日 24:09:12
  * - Firefox: 021年9月12日 00:09:12
  *
- * 注意：hour12: boolean 和 hourCycle：'h11' | 'h12' | 'h23' | 'h24' 是不可共用的
+ * 注意：hour12: boolean 和 hourCycle：'h11' | 'h12' | 'h23' | 'h24' 不可共用
  */
 const OPTIONS_TIME: Intl.DateTimeFormatOptions = {
   hour: '2-digit',

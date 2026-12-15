@@ -7,7 +7,7 @@ export default function formatText<V extends object>(text: string, values?: V, e
       return match.slice(1);
     }
     
-    const value = (values as Record<string, unknown>)[k];
+    const value = (values as Record<string, unknown> | undefined)?.[k];
     
     if (value === undefined) {
       return '';
