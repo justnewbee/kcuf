@@ -160,11 +160,5 @@ export default function DemoDefault(): ReactElement {
         lines: false
       })}
     </DemoRow>
-    <H1>Date</H1>
-    <DemoHeader />
-    <DemoRow source="intl.formatDate(new Date())">
-      {/* eslint-disable-next-line @eslint-react/purity */}
-      {intl.formatDate(new Date())}
-    </DemoRow>
   </>;
 }

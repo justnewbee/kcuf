@@ -4,6 +4,20 @@
 
 底层消息格式化由 `@formatjs/intl` 提供，文案遵循 ICU MessageFormat 语法；本包只在其上增加 React 渲染与指令约定。
 
+## 特性
+
+* ⚡ **继承 core 能力**：locale 归一化、消息回退（`locale` → `defaultLocale` → `en-US`）、TS key 约束、`IntlShape` 成员（`formatNumber`、`formatDate`、`locale` 等）全部来自 `@kcuf/intl-factory-core`
+* 📝 **`!html` 指令**：key 中包含 `!html` 时，文案中的 HTML 会通过 `IntlRc` 渲染（`<span class="kcuf-intl">`）；`IntlRc` 在渲染前会移除 `script` / `style` 及 `img` 的 `onload` / `onerror` 属性
+* 📄 **`!lines` 指令**：key 中包含 `!lines` 时，文案按 `\n` 拆分为多行并渲染为结构化元素（`<div class="kcuf-intl">` 包裹）：
+  - 普通行 → `<p>`
+  - 以 `*` 或 `-` 加空格开头 → `<ul><li>`
+  - 以数字加 `.` 和空格开头 → `<ol><li>`
+  - 单独一行 3 个及以上 `-` → `<hr>`
+  - 列表项前加缩进（空格或制表符）会作为上一列表项的嵌套子列表，支持多层嵌套以及 `ul`/`ol` 混用
+* 🧩 **指令可组合**：`!html!lines` 同时启用，多行结构中的每段文本仍可按 HTML 渲染
+* 🎯 **显式指令覆盖**：第三个参数 `instructionsOverride` 可在不修改 key 的情况下开启或关闭指令，优先级高于 key 中的指令
+* 🔒 **默认纯文本**：未带任何指令时直接返回 `string`，HTML 和换行都按字面输出
+
 ## Why
 
 `@kcuf/intl-factory-core` 固定 `ignoreTag: true`，只返回纯文本 `string`，不解析也不渲染任何标签。但实际业务偶尔需要在文案中保留少量有语义的内联标签（如 `<strong>`、`<code>`、`<a>`）或按换行输出列表：
@@ -48,20 +62,6 @@ intl('hello:{user}', {
 intl('message!html'); // → <span class="kcuf-intl">...</span>（ReactElement，渲染 HTML）
 intl('message!lines'); // → <div class="kcuf-intl">...</div>（ReactElement，渲染多行结构）
 ```
-
-## 特性
-
-* ⚡ **继承 core 能力**：locale 归一化、消息回退（`locale` → `defaultLocale` → `en-US`）、TS key 约束、`IntlShape` 成员（`formatNumber`、`formatDate`、`locale` 等）全部来自 `@kcuf/intl-factory-core`
-* 📝 **`!html` 指令**：key 中包含 `!html` 时，文案中的 HTML 会通过 `IntlRc` 渲染（`<span class="kcuf-intl">`）；`IntlRc` 在渲染前会移除 `script` / `style` 及 `img` 的 `onload` / `onerror` 属性
-* 📄 **`!lines` 指令**：key 中包含 `!lines` 时，文案按 `\n` 拆分为多行并渲染为结构化元素（`<div class="kcuf-intl">` 包裹）：
-  - 普通行 → `<p>`
-  - 以 `*` 或 `-` 加空格开头 → `<ul><li>`
-  - 以数字加 `.` 和空格开头 → `<ol><li>`
-  - 单独一行 3 个及以上 `-` → `<hr>`
-  - 列表项前加缩进（空格或制表符）会作为上一列表项的嵌套子列表，支持多层嵌套以及 `ul`/`ol` 混用
-* 🧩 **指令可组合**：`!html!lines` 同时启用，多行结构中的每段文本仍可按 HTML 渲染
-* 🎯 **显式指令覆盖**：第三个参数 `instructionsOverride` 可在不修改 key 的情况下开启或关闭指令，优先级高于 key 中的指令
-* 🔒 **默认纯文本**：未带任何指令时直接返回 `string`，HTML 和换行都按字面输出
 
 ## API
 

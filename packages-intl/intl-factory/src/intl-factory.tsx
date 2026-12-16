@@ -13,7 +13,7 @@ import {
   IIntlFactoryOptions,
   IIntlInstructions,
   IIntlInstructionsOverride,
-  IIntlX
+  IIntlFnX
 } from './types';
 
 /**
@@ -25,7 +25,7 @@ export default function intlFactory<M extends IntlMessagesBase>(messagesMap: Int
   instructionSeparator = '!',
   htmlInstruction = 'html',
   linesInstruction = 'lines'
-}: IIntlFactoryOptions = {}): IIntlX<M> {
+}: IIntlFactoryOptions = {}): IIntlFnX<M> {
   const intl = intlFactoryCore(messagesMap, locale, defaultLocale);
   
   /**
@@ -60,7 +60,7 @@ export default function intlFactory<M extends IntlMessagesBase>(messagesMap: Int
       html,
       lines
     }} />;
-  }) as IIntlX<M>;
+  }) as IIntlFnX<M>;
   
   for (const k in intl) {
     (intlX as unknown as Record<string, unknown>)[k] = intl[k as keyof typeof intl];

@@ -11,4 +11,5 @@ export default {
 } satisfies Meta;
 
 export { default as Default } from './story-default';
+export { default as FormatFn } from './story-format-fn';
 export { default as Icu } from './story-icu';

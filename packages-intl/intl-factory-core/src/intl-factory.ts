@@ -15,7 +15,8 @@ import {
 import {
   normalizeLocale,
   escapeValues,
-  resolveMessages
+  resolveMessages,
+  durationFromMilliseconds
 } from './util';
 
 export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TIntlMessagesMap<M>, locale = DEFAULT_LOCALE, defaultLocale = DEFAULT_LOCALE): IIntlFn<M> {
@@ -44,6 +45,24 @@ export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TI
   }
   
   intl.getOriginalMessage = (key: keyof M): string | undefined => resolvedMessages[key];
+  
+  intl.formatDateTime = value => {
+    if (!value) {
+      return '';
+    }
+    
+    return `${intlCore.formatDate(value)} ${intlCore.formatTime(value)}`;
+  };
+  
+  intl.formatDuration = (value, options) => intlCore.formatDuration(durationFromMilliseconds(value), {
+    style: 'narrow',
+    ...options
+  });
+  
+  intl.formatDurationToParts = (value, options) => intlCore.formatDurationToParts(durationFromMilliseconds(value), {
+    style: 'narrow',
+    ...options
+  });
   
   return intl;
 }

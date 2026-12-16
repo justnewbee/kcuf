@@ -112,6 +112,58 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
     expect('$t' in intl).toBe(false);
   });
   
+  test('formats date time with formatDateTime', () => {
+    const intl = intlFactory(messagesMap, 'zh-CN');
+    const date = new Date(2026, 11, 16, 10, 30, 5);
+    
+    expect(intl.formatDateTime(date)).toBe('2026/12/16 10:30');
+  });
+  
+  test('formats duration in milliseconds with formatDuration', () => {
+    const enIntl = intlFactory(messagesMap);
+    const zhIntl = intlFactory(messagesMap, 'zh-CN');
+    
+    expect(enIntl.formatDuration(0)).toBe('');
+    expect(enIntl.formatDuration(999)).toBe('999ms');
+    expect(enIntl.formatDuration(1500)).toBe('1s 500ms');
+    expect(enIntl.formatDuration(90061000)).toBe('1d 1h 1m 1s');
+    expect(zhIntl.formatDuration(90061000)).toBe('1天1小时1分钟1秒');
+    expect(enIntl.formatDuration(1500, {
+      style: 'long'
+    })).toBe('1 second, 500 milliseconds');
+  });
+  
+  test('formats duration parts in milliseconds with formatDurationToParts', () => {
+    const intl = intlFactory(messagesMap);
+    
+    expect(intl.formatDurationToParts(1500)).toEqual([
+      {
+        type: 'integer',
+        value: '1',
+        unit: 'second'
+      },
+      {
+        type: 'unit',
+        value: 's',
+        unit: 'second'
+      },
+      {
+        type: 'literal',
+        value: ' '
+      },
+      {
+        type: 'integer',
+        value: '500',
+        unit: 'millisecond'
+      },
+      {
+        type: 'unit',
+        value: 'ms',
+        unit: 'millisecond'
+      }
+    ]);
+  });
+  
   test('falls back to the key itself when the message does not exist', () => {
     const intl = intlFactory(messagesMap, 'zh-CN');
     const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => undefined);
