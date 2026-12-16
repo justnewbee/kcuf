@@ -27,7 +27,7 @@ const ScAlert = styled.div<IScProps>`
 `;
 const ScAlertIcon = styled(Icon)`
   float: left;
-  font-size: 16px;
+  font-size: 1.1em;
 `;
 const ScAlertTitle = styled.header`
   margin-bottom: 4px;
@@ -41,7 +41,7 @@ const ScAlertContent = styled.div`
 `;
 
 export default function Alert({
-  type = 'help',
+  type = 'info',
   title,
   children,
   ...restProps
