@@ -13,14 +13,22 @@ describe('createLineGroup(type, items): ILineGroup', () => {
   test('strips ordered list prefixes', () => {
     expect(createLineGroup(ETypeLine.OL, ['1. one', '  2. two'])).toEqual({
       type: ETypeLine.OL,
-      items: ['one', 'two']
+      items: [{
+        text: 'one'
+      }, {
+        text: 'two'
+      }]
     });
   });
 
   test('strips unordered list prefixes', () => {
     expect(createLineGroup(ETypeLine.UL, ['* one', '- two'])).toEqual({
       type: ETypeLine.UL,
-      items: ['one', 'two']
+      items: [{
+        text: 'one'
+      }, {
+        text: 'two'
+      }]
     });
   });
 
@@ -34,7 +42,13 @@ describe('createLineGroup(type, items): ILineGroup', () => {
   test('keeps paragraph items unchanged', () => {
     expect(createLineGroup(ETypeLine.P, ['first', '', 'last'])).toEqual({
       type: ETypeLine.P,
-      items: ['first', '', 'last']
+      items: [{
+        text: 'first'
+      }, {
+        text: ''
+      }, {
+        text: 'last'
+      }]
     });
   });
 });

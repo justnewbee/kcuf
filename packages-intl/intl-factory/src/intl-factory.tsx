@@ -12,6 +12,7 @@ import IntlRc from '@kcuf/intl-rc';
 import {
   IIntlFactoryOptions,
   IIntlInstructions,
+  IIntlInstructionsOverride,
   IIntlX
 } from './types';
 
@@ -39,15 +40,16 @@ export default function intlFactory<M extends IntlMessagesBase>(messagesMap: Int
     };
   }
   
-  const intlX = ((id: keyof M, values?: IntlValues | null, instructionsOverride?: IIntlInstructions): string | ReactElement => {
+  const intlX = ((id: keyof M, values?: IntlValues | null, instructionsOverride?: IIntlInstructionsOverride): string | ReactElement => {
     const {
       lines,
-      html
+      html,
+      shouldEscapeValues
     } = {
       ...checkIdForInstructions(id as string),
       ...instructionsOverride
     };
-    const text = values ? intl(id, values, html) : intl(id);
+    const text = values ? intl(id, values, shouldEscapeValues) : intl(id);
     
     if (!html && !lines) { // 没有特殊处理
       return text;

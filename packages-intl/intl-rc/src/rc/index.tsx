@@ -8,7 +8,8 @@ import {
   IIntlProps
 } from '../types';
 import {
-  parseLines
+  parseLines,
+  sanitizeHtml
 } from '../util';
 
 import Lines from './lines';
@@ -102,7 +103,7 @@ export default function Intl({
   
   if (html && /[<&]/.test(text)) {
     return <span className="kcuf-intl" dangerouslySetInnerHTML={{
-      __html: text
+      __html: sanitizeHtml(text)
     }} />;
   }
   

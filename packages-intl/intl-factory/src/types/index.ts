@@ -5,7 +5,7 @@ import {
 import {
   IntlMessagesBase,
   IntlValues,
-  IntlCore
+  IntlFn
 } from '@kcuf/intl-factory-core';
 
 export interface IIntlFactoryOptions {
@@ -21,7 +21,11 @@ export interface IIntlInstructions {
   lines?: boolean;
 }
 
-export interface IIntlX<M extends IntlMessagesBase> extends IntlCore {
+export interface IIntlInstructionsOverride extends IIntlInstructions {
+  shouldEscapeValues?: boolean;
+}
+
+export interface IIntlX<M extends IntlMessagesBase> extends IntlFn<M> {
   // 通常返回 string，若 key 或 instructionsOverride 中带了指令，则可能返回 ReactElement
-  <T extends boolean>(id: keyof M, values?: IntlValues | null, instructionsOverride?: IIntlInstructions): T extends true ? ReactElement : string;
+  <T extends boolean>(id: keyof M, values?: IntlValues | null, instructionsOverride?: IIntlInstructionsOverride): T extends true ? ReactElement : string;
 }

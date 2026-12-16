@@ -10,48 +10,28 @@ import {
   IIntlFn
 } from './types';
 import {
+  DEFAULT_LOCALE
+} from './const';
+import {
   normalizeLocale,
-  escapeValues
+  escapeValues,
+  resolveMessages
 } from './util';
-
-const DEFAULT_LOCALE = 'en-US';
 
 export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TIntlMessagesMap<M>, locale = DEFAULT_LOCALE, defaultLocale = DEFAULT_LOCALE): IIntlFn<M> {
   const normalizedLocale = normalizeLocale(locale);
   const normalizedDefaultLocale = normalizeLocale(defaultLocale);
-  let defaultMessages: M | undefined;
-  let messages: M | undefined;
-  
-  for (const k in messagesMap) {
-    const normalizedKey = normalizeLocale(k);
-    
-    if (!defaultMessages && normalizedKey === DEFAULT_LOCALE) {
-      defaultMessages = messagesMap[k];
-    }
-    
-    if (normalizedKey === normalizedDefaultLocale) {
-      defaultMessages = messagesMap[k];
-    }
-    
-    if (normalizedKey === normalizedLocale) {
-      messages = messagesMap[k];
-      
-      break;
-    }
-  }
+  const resolvedMessages = resolveMessages(messagesMap, normalizedLocale, normalizedDefaultLocale);
   
   const intlCore = createIntl({
     locale: normalizedLocale,
     defaultLocale: normalizedDefaultLocale,
-    messages: {
-      ...defaultMessages,
-      ...messages
-    }
+    messages: resolvedMessages
   }, createIntlCache()); // createIntlCache is optional but recommended for it prevents memory leak
   
-  const intl = ((key: keyof M, values?: TIntlValues, escape?: boolean): string => intlCore.formatMessage({
+  const intl = ((key: keyof M, values?: TIntlValues, shouldEscapeValues?: boolean): string => intlCore.formatMessage({
     id: key as string
-  }, values && escape ? escapeValues(values) : values, {
+  }, values && shouldEscapeValues ? escapeValues(values) : values, {
     ignoreTag: true
   })) as IIntlFn<M>;
   
@@ -62,6 +42,8 @@ export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TI
     
     (intl as unknown as Record<string, unknown>)[k] = intlCore[k as keyof typeof intlCore];
   }
+  
+  intl.getOriginalMessage = (key: keyof M): string | undefined => resolvedMessages[key];
   
   return intl;
 }

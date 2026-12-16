@@ -57,6 +57,20 @@ describe('Intl', () => {
     expect(container.querySelector('.kcuf-intl')).toBeNull();
   });
   
+  test('removes dangerous script, style and img event handlers when rendering HTML', () => {
+    const {
+      container
+    } = render(<IntlRc text={'Hello<script>alert(1)</script><style>body{}</style><img src="x" onerror="alert(2)" onload="alert(3)">!'} />);
+    const span = container.querySelector('span.kcuf-intl');
+    
+    expect(span?.querySelector('script')).toBeNull();
+    expect(span?.querySelector('style')).toBeNull();
+    expect(span?.textContent).toBe('Hello!');
+    expect(span?.querySelector('img')?.getAttribute('src')).toBe('x');
+    expect(span?.querySelector('img')?.hasAttribute('onerror')).toBe(false);
+    expect(span?.querySelector('img')?.hasAttribute('onload')).toBe(false);
+  });
+  
   test('renders multiline text into paragraphs, lists and rules', () => {
     const {
       container
@@ -116,6 +130,59 @@ Second line
     expect(container.textContent).toContain('First <strong>bold</strong>');
     expect(container.textContent).toContain('<em>Unordered</em>');
     expect(container.textContent).toContain('<em>Ordered</em>');
+  });
+  
+  test('renders nested ordered and unordered lists from indentation', () => {
+    const {
+      container
+    } = render(<IntlRc
+      lines
+      text={`* Item A
+  * Sub A1
+  * Sub A2
+* Item B
+  1. Ordered A
+     * Deep A
+  2. Ordered B`} />);
+    const topItems = container.querySelectorAll('div.kcuf-intl > ul > li');
+    const nestedUl = topItems[0]?.querySelector('ul');
+    const nestedOl = topItems[1]?.querySelector('ol');
+    
+    expect(topItems).toHaveLength(2);
+    expect(topItems[0]?.textContent).toBe('Item ASub A1Sub A2');
+    expect(topItems[1]?.textContent).toBe('Item BOrdered ADeep AOrdered B');
+    expect(nestedUl?.children).toHaveLength(2);
+    expect(Array.from(nestedUl?.children ?? []).map(v => v.textContent)).toEqual(['Sub A1', 'Sub A2']);
+    expect(nestedOl?.children).toHaveLength(2);
+    expect(nestedOl?.querySelector('li ul')?.children).toHaveLength(1);
+    expect(nestedOl?.querySelector('li ul li')?.textContent).toBe('Deep A');
+  });
+  
+  test('renders HTML inside nested list items', () => {
+    const {
+      container
+    } = render(<IntlRc
+      lines
+      text={`* <em>Top</em>
+  * <strong>Nested</strong>`} />);
+    
+    expect(container.querySelector('ul li em')?.textContent).toBe('Top');
+    expect(container.querySelector('ul ul li strong')?.textContent).toBe('Nested');
+  });
+  
+  test('removes dangerous tags and img event handlers inside lines', () => {
+    const {
+      container
+    } = render(<IntlRc
+      lines
+      text={`First<script>alert(1)</script>
+* <style>body{}</style><img src="x" onerror="alert(2)">Item`} />);
+    
+    expect(container.querySelector('script')).toBeNull();
+    expect(container.querySelector('style')).toBeNull();
+    expect(container.querySelector('p')?.textContent).toBe('First');
+    expect(container.querySelector('img')?.hasAttribute('onerror')).toBe(false);
+    expect(container.querySelector('ul li')?.textContent).toBe('Item');
   });
   
   test('falls back to HTML rendering for a single line when lines is true', () => {

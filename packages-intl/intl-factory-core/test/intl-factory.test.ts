@@ -149,7 +149,7 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
     }, false)).toBe('Hello, <b>World</b>!');
   });
   
-  test('escapes HTML in values when escape is true', () => {
+  test('escapes HTML in values when shouldEscapeValues is true', () => {
     const intl = intlFactory({
       'en-US': {
         greeting: 'Hello, {name}!',

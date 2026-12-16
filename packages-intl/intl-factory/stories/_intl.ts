@@ -14,13 +14,26 @@ const localeZhCn = {
 只要你需要在 key 的末尾添加 <code>!lines</code>（可以和 <code>!html</code> 并用），就可以自动按文案的原始换行渲染出 <code>p</code>、<code>ul</code>或 <code>ol</code>。
 一行中连续三个以上的 <code>-</code> 可以生成一条 HR（不可有其他字符）
 ---
-无序列表 UL 用 <code>*</code> 开头：
+无序列表 UL 用 <code>*</code> 或 <code>-</code> 开头：
 * 无序列表
 * 无序列表
-有序列表 OL 用 数字加 <code>.</code> 开头：
+- 无序列表
+- 无序列表
+有序列表 OL 用 数字（随便写，但建议按序写）加 <code>.</code> 开头：
 1. 有序列表
 2. 有序列表
+0. 有序列表
+0. 有序列表
 过于复杂的 HTML 文案，从设计上就应该杜绝。`,
+  'nested!lines': `多级嵌套列表：
+* 一级无序列表 1
+  * 二级无序列表 1.1
+    1. 三级有序列表 1.1.1
+    2. 三级有序列表 1.1.2
+  * 二级无序列表 1.2
+* 一级无序列表 2
+  1. 二级有序列表 2.1
+  2. 二级有序列表 2.2`,
   'html:without_html': '我有 HTML，但没有指令 <code>html</code>'
 };
 const localeEnUs = {
@@ -45,6 +58,15 @@ OL (Ordered List) starts with a number and <code>.</code>:
 1. Ordered List 1
 2. Ordered List 2
 As of very complex HTML message, we shall avoid it at design phase.`,
+  'nested!lines': `Nested lists:
+* Unordered List 1
+  * Nested Unordered List 1.1
+    1. Deep Ordered List 1.1.1
+    2. Deep Ordered List 1.1.2
+  * Nested Unordered List 1.2
+* Unordered List 2
+  1. Nested Ordered List 2.1
+  2. Nested Ordered List 2.2`,
   'html:without_html': 'I have HTML, but no <code>html</code> instruction'
 };
 

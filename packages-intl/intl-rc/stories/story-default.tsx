@@ -17,6 +17,14 @@ const TEXT_LINES = `第一段的第一行，支持 <strong>HTML</strong>。
 * 无序列表项 2
 1. 有序列表项 1
 2. 有序列表项 2`;
+const TEXT_NESTED_LINES = `* 一级无序列表 1
+  * 二级无序列表 1.1
+    1. 三级有序列表 1.1.1
+    2. 三级有序列表 1.1.2
+  * 二级无序列表 1.2
+* 一级无序列表 2
+  1. 二级有序列表 2.1
+  2. 二级有序列表 2.2`;
 
 export default function StoryDefault(): ReactElement {
   return <>
@@ -36,6 +44,8 @@ export default function StoryDefault(): ReactElement {
     <Intl lines text={TEXT_LINES} />
     <H1>Lines（禁用 HTML）</H1>
     <Intl lines html={false} text={TEXT_LINES} />
+    <H1>Lines（多级嵌套列表）</H1>
+    <Intl lines text={TEXT_NESTED_LINES} />
     <H1>Lines 单行回退</H1>
     <P>
       <Intl lines text={TEXT_HTML} />

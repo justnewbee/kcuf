@@ -1,11 +1,12 @@
 {
   "name": "@kcuf/intl-formatter",
-  "version": "0.0.2",
-  "description": "Basic intl formatters.",
+  "version": "0.1.0",
+  "description": "Pure and basic intl formatters.",
   "keywords": [
     "formatText",
     "formatNumber",
     "formatDate",
+    "formatDuration",
     "formatFileSize"
   ],
   "license": "MIT",

@@ -2,14 +2,17 @@ import {
   ETypeLine
 } from '../enum';
 
-export interface ILineGroup {
-  type: ETypeLine;
-  items: string[];
+export interface ILineGroupItem {
+  text: string;
+  children?: ILineGroup[];
 }
 
-export interface ILinesProps {
+export interface ILineGroup {
   type: ETypeLine;
-  items: string[];
+  items: ILineGroupItem[];
+}
+
+export interface ILinesProps extends ILineGroup {
   html?: boolean;
 }
 

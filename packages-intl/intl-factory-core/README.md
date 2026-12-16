@@ -66,7 +66,7 @@ intl.formatMessage({
 * 🔁 **消息回退**：查找顺序为 `locale` → `defaultLocale` → `en-US`，当前 locale 缺失的文案会由兜底 locale 补上
 * 🧩 **保留 IntlShape 能力**：返回的 `intl` 同时是 `IntlShape`，可直接使用 `formatNumber`、`formatDate`、`locale` 等成员；仅移除了 `formatMessage` 及其别名 `$t`，因为 `intl` 本身就是它们的简化
 * 🚫 **无标签解析**：内部固定传入 `ignoreTag: true`，不做 HTML/JSX 富文本解析，message 中的 `<b>{name}</b>` 会原样输出为字面量文本，`{name}` 的取值也会按字面插入而不被当作标签解析
-* 🛡️ **可选 HTML 转义**：第三个参数 `escape` 为 `true` 时，会先对字符串类型的 `values` 属性做 `&`、`<`、`>` 转义再插值（不修改原对象）；默认为 `false`，取值按原样插入
+* 🛡️ **可选 HTML 转义**：第三个参数 `shouldEscapeValues` 为 `true` 时，会先对字符串类型的 `values` 属性做 `&`、`<`、`>` 转义再插值（不修改原对象）；默认为 `false`，取值按原样插入
 
 ## API
 
@@ -91,7 +91,7 @@ intl.locale; // 归一化后的 locale
 intl.formatNumber(1234.5); // 复用 IntlShape 的格式化能力
 ```
 
-`intl(key, values?, escape?)` 的第三个参数 `escape` 默认为 `false`；由于内部固定 `ignoreTag: true`，message 模板与 `values` 中的标签都不会被解析，需要输出到 HTML 时请按需开启 `escape` 自行转义取值。
+`intl(key, values?, shouldEscapeValues?)` 的第三个参数 `shouldEscapeValues` 默认为 `false`；由于内部固定 `ignoreTag: true`，message 模板与 `values` 中的标签都不会被解析，需要输出到 HTML 时请按需开启 `shouldEscapeValues` 自行转义取值。
 
 ## FAQ
 
