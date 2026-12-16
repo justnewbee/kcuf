@@ -2213,6 +2213,94 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
+  packages-intl/intl-factory:
+    dependencies:
+      '@babel/runtime':
+        specifier: '>=7.0.0'
+        version: 7.29.10
+      '@kcuf/intl-factory-core':
+        specifier: workspace:^
+        version: link:../intl-factory-core
+      '@kcuf/intl-rc':
+        specifier: workspace:^
+        version: link:../intl-rc
+    devDependencies:
+      '@babel/cli':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))
+      '@babel/core':
+        specifier: ^7.29.7
+        version: 7.29.7(supports-color@8.1.1)
+      '@babel/plugin-transform-react-jsx':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/plugin-transform-runtime':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-env':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-react':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-typescript':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@chromatic-com/storybook':
+        specifier: ^5.6.1
+        version: 5.6.1(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
+      '@kcuf/demo-rc':
+        specifier: workspace:^
+        version: link:../../packages-demo/demo-rc
+      '@kcuf/ts-config':
+        specifier: workspace:^
+        version: link:../../packages-config/ts-config
+      '@storybook/addon-docs':
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react@19.3.4)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
+      '@storybook/addon-links':
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
+      '@storybook/react-vite':
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(sass@1.109.0)(terser@5.51.2)(yaml@2.9.1))
+      '@testing-library/react':
+        specifier: ^16.3.3
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@types/react':
+        specifier: ^19.3.4
+        version: 19.3.4
+      '@vitest/coverage-v8':
+        specifier: ^5.1.2
+        version: 5.1.2(vitest@5.1.2)
+      babel-plugin-react-compiler:
+        specifier: ^1.0.0
+        version: 1.0.0
+      babel-plugin-styled-components:
+        specifier: ^2.4.0
+        version: 2.4.0(@babel/core@7.29.7(supports-color@8.1.1))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)
+      jsdom:
+        specifier: ^31.3.0
+        version: 31.3.0(@noble/hashes@1.8.0)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      rimraf:
+        specifier: ^6.1.5
+        version: 6.1.5
+      storybook:
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react@19.3.4)(react@19.3.1)
+      styled-components:
+        specifier: ^6.7.0
+        version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^5.1.2
+        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(sass@1.109.0)(terser@5.51.2)(yaml@2.9.1))
+
   packages-intl/intl-factory-core:
     dependencies:
       '@babel/runtime':
@@ -2289,6 +2377,88 @@ importers:
       rimraf:
         specifier: ^6.1.5
         version: 6.1.5
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^5.1.2
+        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(sass@1.109.0)(terser@5.51.2)(yaml@2.9.1))
+
+  packages-intl/intl-rc:
+    dependencies:
+      '@babel/runtime':
+        specifier: '>=7.0.0'
+        version: 7.29.10
+    devDependencies:
+      '@babel/cli':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))
+      '@babel/core':
+        specifier: ^7.29.7
+        version: 7.29.7(supports-color@8.1.1)
+      '@babel/plugin-transform-react-jsx':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/plugin-transform-runtime':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-env':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-react':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-typescript':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@chromatic-com/storybook':
+        specifier: ^5.6.1
+        version: 5.6.1(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
+      '@kcuf/demo-rc':
+        specifier: workspace:^
+        version: link:../../packages-demo/demo-rc
+      '@kcuf/ts-config':
+        specifier: workspace:^
+        version: link:../../packages-config/ts-config
+      '@storybook/addon-docs':
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react@19.3.4)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
+      '@storybook/addon-links':
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))
+      '@storybook/react-vite':
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(sass@1.109.0)(terser@5.51.2)(yaml@2.9.1))
+      '@testing-library/react':
+        specifier: ^16.3.3
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@types/react':
+        specifier: ^19.3.4
+        version: 19.3.4
+      '@vitest/coverage-v8':
+        specifier: ^5.1.2
+        version: 5.1.2(vitest@5.1.2)
+      babel-plugin-react-compiler:
+        specifier: ^1.0.0
+        version: 1.0.0
+      babel-plugin-styled-components:
+        specifier: ^2.4.0
+        version: 2.4.0(@babel/core@7.29.7(supports-color@8.1.1))(styled-components@6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(supports-color@8.1.1)
+      jsdom:
+        specifier: ^31.3.0
+        version: 31.3.0(@noble/hashes@1.8.0)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      rimraf:
+        specifier: ^6.1.5
+        version: 6.1.5
+      storybook:
+        specifier: ^11.0.5
+        version: 11.0.5(@types/react@19.3.4)(react@19.3.1)
+      styled-components:
+        specifier: ^6.7.0
+        version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3

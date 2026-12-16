@@ -1,0 +1,1 @@
+# @kcuf/intl-factory

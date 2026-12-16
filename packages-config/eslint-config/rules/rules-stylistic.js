@@ -108,7 +108,8 @@ export default {
   '@stylistic/multiline-ternary': ['error', 'never'],
   '@stylistic/quote-props': ['error', 'as-needed'],
   '@stylistic/quotes': ['error', 'single', {
-    allowTemplateLiterals: 'never' // 默认 always
+    avoidEscape: true,
+    allowTemplateLiterals: 'avoidEscape' // 默认 always
   }],
   '@stylistic/member-delimiter-style': ['error', {
     multiline: {

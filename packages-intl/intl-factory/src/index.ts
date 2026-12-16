@@ -1,9 +1,14 @@
-export * from '@kcuf/intl-factory-basic';
-
-export { default } from './factory';
+export { default } from './intl-factory';
 
 export type {
-  IFnIntl as FnIntl,
+  IIntlX as IntlT,
   IIntlFactoryOptions as IntlFactoryOptions,
   IIntlInstructions as IntlInstructions
 } from './types';
+
+export type {
+  IntlMessagesBase,
+  IntlMessagesMap,
+  IntlValues,
+  IntlCore
+} from '@kcuf/intl-factory-core';

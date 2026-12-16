@@ -4,16 +4,19 @@ import {
 } from '@formatjs/intl';
 
 import {
-  TMessagesMap,
-  IIntlT
+  TIntlMessagesBase,
+  TIntlMessagesMap,
+  TIntlValues,
+  IIntlFn
 } from './types';
 import {
-  normalizeLocale
+  normalizeLocale,
+  escapeValues
 } from './util';
 
 const DEFAULT_LOCALE = 'en-US';
 
-export default function intlFactory<M extends Record<string, string>>(messagesMap: TMessagesMap<M>, locale = DEFAULT_LOCALE, defaultLocale = DEFAULT_LOCALE): IIntlT<M> {
+export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TIntlMessagesMap<M>, locale = DEFAULT_LOCALE, defaultLocale = DEFAULT_LOCALE): IIntlFn<M> {
   const normalizedLocale = normalizeLocale(locale);
   const normalizedDefaultLocale = normalizeLocale(defaultLocale);
   let defaultMessages: M | undefined;
@@ -46,9 +49,11 @@ export default function intlFactory<M extends Record<string, string>>(messagesMa
     }
   }, createIntlCache()); // createIntlCache is optional but recommended for it prevents memory leak
   
-  const t = ((key: keyof M, values?: Record<string, string | number | boolean>): string => intl.formatMessage({
+  const t = ((key: keyof M, values?: TIntlValues, escape?: boolean): string => intl.formatMessage({
     id: key as string
-  }, values)) as IIntlT<M>;
+  }, values && escape ? escapeValues(values) : values, {
+    ignoreTag: true
+  })) as IIntlFn<M>;
   
   for (const k in intl) {
     if (k === 'formatMessage' || k === '$t') {

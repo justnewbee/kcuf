@@ -1,10 +1,16 @@
-import type {
+import {
   IntlShape
 } from '@formatjs/intl';
 
-export type TMessagesMap<M extends Record<string, string>> = Record<string, M>;
+export type TIntlMessagesBase = Record<string, string>;
 
-export interface IIntlT<M extends Record<string, string>> extends Omit<IntlShape, 'formatMessage' | '$t'> {
+export type TIntlMessagesMap<M extends TIntlMessagesBase> = Record<string, M>;
+
+export type TIntlValues = Record<string, string | number | boolean>;
+
+export interface IIntlCore extends Omit<IntlShape, 'formatMessage' | '$t'> {}
+
+export interface IIntlFn<M extends TIntlMessagesBase> extends IIntlCore {
   (key: keyof M): string;
-  <V extends object = Record<string, string | number | boolean>>(key: keyof M, values: V): string;
+  <V extends TIntlValues>(key: keyof M, values: V, escape?: boolean): string;
 }

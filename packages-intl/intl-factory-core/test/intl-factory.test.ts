@@ -22,39 +22,39 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
       farewell: '再見'
     }
   };
-
+  
   test('formats messages with the default locale', () => {
-    const t = intlFactory(messagesMap);
-
-    expect(t('greeting', {
+    const intl = intlFactory(messagesMap);
+    
+    expect(intl('greeting', {
       name: 'World'
     })).toBe('Hello, World!');
-    expect(t('farewell')).toBe('Bye');
+    expect(intl('farewell')).toBe('Bye');
   });
-
+  
   test('formats messages with the given locale', () => {
-    const t = intlFactory(messagesMap, 'zh-CN');
-
-    expect(t('greeting', {
+    const intl = intlFactory(messagesMap, 'zh-CN');
+    
+    expect(intl('greeting', {
       name: '世界'
     })).toBe('你好，世界!');
-    expect(t('farewell')).toBe('再见');
+    expect(intl('farewell')).toBe('再见');
   });
-
+  
   test('formats number values', () => {
-    const t = intlFactory({
+    const intl = intlFactory({
       'en-US': {
         stats: '{count} items'
       }
     });
-
-    expect(t('stats', {
+    
+    expect(intl('stats', {
       count: 3
     })).toBe('3 items');
   });
-
+  
   test('normalizes locale and messages map keys', () => {
-    const t = intlFactory({
+    const intl = intlFactory({
       en_US: {
         greeting: 'Hello, {name}!'
       },
@@ -62,63 +62,145 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
         greeting: '你好，{name}!'
       }
     }, 'zhCN');
-
-    expect(t('greeting', {
+    
+    expect(intl('greeting', {
       name: '世界'
     })).toBe('你好，世界!');
   });
-
+  
   test('prefers the given locale over the default locale', () => {
-    const t = intlFactory(messagesMap, 'zh-TW', 'zh-CN');
-
-    expect(t('greeting', {
+    const intl = intlFactory(messagesMap, 'zh-TW', 'zh-CN');
+    
+    expect(intl('greeting', {
       name: '世界'
     })).toBe('哈囉，世界!');
-    expect(t('farewell')).toBe('再見');
+    expect(intl('farewell')).toBe('再見');
   });
-
+  
   test('falls back to the given default locale', () => {
-    const t = intlFactory(messagesMap, 'fr-FR', 'zh-CN');
-
-    expect(t('greeting', {
+    const intl = intlFactory(messagesMap, 'fr-FR', 'zh-CN');
+    
+    expect(intl('greeting', {
       name: '世界'
     })).toBe('你好，世界!');
-    expect(t('farewell')).toBe('再见');
+    expect(intl('farewell')).toBe('再见');
   });
-
+  
   test('falls back to en-US messages when no default locale matches', () => {
-    const t = intlFactory(messagesMap, 'fr-FR', 'fr-FR');
-
-    expect(t('greeting', {
+    const intl = intlFactory(messagesMap, 'fr-FR', 'fr-FR');
+    
+    expect(intl('greeting', {
       name: 'World'
     })).toBe('Hello, World!');
-    expect(t('farewell')).toBe('Bye');
+    expect(intl('farewell')).toBe('Bye');
   });
-
+  
   test('exposes IntlShape members on the returned function', () => {
-    const t = intlFactory(messagesMap, 'zh-CN');
-
-    expect(typeof t).toBe('function');
-    expect(t.locale).toBe('zh-CN');
-    expect(t.defaultLocale).toBe('en-US');
-    expect(t.formatNumber(1234.5)).toBe('1,234.5');
-    expect(typeof t.formatDate).toBe('function');
+    const intl = intlFactory(messagesMap, 'zh-CN');
+    
+    expect(typeof intl).toBe('function');
+    expect(intl.locale).toBe('zh-CN');
+    expect(intl.defaultLocale).toBe('en-US');
+    expect(intl.formatNumber(1234.5)).toBe('1,234.5');
+    expect(typeof intl.formatDate).toBe('function');
   });
-
+  
   test('does not expose formatMessage or $t', () => {
-    const t = intlFactory(messagesMap, 'zh-CN');
-
-    expect('formatMessage' in t).toBe(false);
-    expect('$t' in t).toBe(false);
+    const intl = intlFactory(messagesMap, 'zh-CN');
+    
+    expect('formatMessage' in intl).toBe(false);
+    expect('$t' in intl).toBe(false);
   });
-
+  
   test('falls back to the key itself when the message does not exist', () => {
-    const t = intlFactory(messagesMap, 'zh-CN');
+    const intl = intlFactory(messagesMap, 'zh-CN');
     const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => undefined);
-
-    expect(t('missing' as never)).toBe('missing');
+    
+    expect(intl('missing' as never)).toBe('missing');
     expect(errorSpy).toHaveBeenCalled();
-
+    
+    errorSpy.mockRestore();
+  });
+  
+  test('inserts HTML in values verbatim without escaping', () => {
+    const intl = intlFactory({
+      'en-US': {
+        greeting: 'Hello, {name}!'
+      }
+    });
+    
+    expect(intl('greeting', {
+      name: '<b>World</b>'
+    })).toBe('Hello, <b>World</b>!');
+    expect(intl('greeting', {
+      name: '<script>alert(1)</script>'
+    })).toBe('Hello, <script>alert(1)</script>!');
+    expect(intl('greeting', {
+      name: '<a href="https://example.com/?a=1&b=2">link</a>'
+    })).toBe('Hello, <a href="https://example.com/?a=1&b=2">link</a>!');
+    expect(intl('greeting', {
+      name: '&lt;b&gt; & "quoted"'
+    })).toBe('Hello, &lt;b&gt; & "quoted"!');
+    expect(intl('greeting', {
+      name: '{other}'
+    })).toBe('Hello, {other}!');
+    expect(intl('greeting', {
+      name: '<b>World</b>'
+    }, false)).toBe('Hello, <b>World</b>!');
+  });
+  
+  test('escapes HTML in values when escape is true', () => {
+    const intl = intlFactory({
+      'en-US': {
+        greeting: 'Hello, {name}!',
+        stats: '{count} items'
+      }
+    });
+    
+    expect(intl('greeting', {
+      name: '<b>World</b>'
+    }, true)).toBe('Hello, &lt;b&gt;World&lt;/b&gt;!');
+    expect(intl('greeting', {
+      name: '<script>alert("x")</script>'
+    }, true)).toBe('Hello, &lt;script&gt;alert("x")&lt;/script&gt;!');
+    expect(intl('greeting', {
+      name: 'a & b'
+    }, true)).toBe('Hello, a &amp; b!');
+    expect(intl('greeting', {
+      name: '&lt;b&gt;'
+    }, true)).toBe('Hello, &amp;lt;b&amp;gt;!');
+    expect(intl('stats', {
+      count: 3
+    }, true)).toBe('3 items');
+  });
+  
+  test('does not mutate values when escaping', () => {
+    const intl = intlFactory({
+      'en-US': {
+        greeting: 'Hello, {name}!'
+      }
+    });
+    const values = {
+      name: '<b>World</b>'
+    };
+    
+    expect(intl('greeting', values, true)).toBe('Hello, &lt;b&gt;World&lt;/b&gt;!');
+    expect(values.name).toBe('<b>World</b>');
+  });
+  
+  test('keeps HTML tags in the message as literal text', () => {
+    const intl = intlFactory({
+      'en-US': {
+        greeting: '<b>{name}</b>'
+      }
+    });
+    const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    
+    expect(intl('greeting', {
+      name: '<i>World</i>'
+    })).toBe('<b><i>World</i></b>');
+    expect(errorSpy).not.toHaveBeenCalled();
+    
     errorSpy.mockRestore();
   });
 });
