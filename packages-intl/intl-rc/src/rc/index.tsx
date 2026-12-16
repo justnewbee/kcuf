@@ -18,12 +18,47 @@ import {
 import Lines from './lines';
 
 const ScIntl = styled.div`
+  strong {
+    font-weight: 600;
+  }
+  
+  em {
+    font-style: italic;
+  }
+  
+  code {
+    padding: 1px 2px;
+    background: hsl(0 0% 50% / 6%);
+    border-radius: 0.25em;
+    color: hsl(264 89% 64%);
+    font-family: Menlo, Consolas, monospace;
+    font-size: 0.9em;
+  }
+  
+  kbd {
+    display: inline-block;
+    padding: 0 4px;
+    background: linear-gradient(hsl(0 0% 100% / 50%), hsl(216 17% 94% / 50%));
+    border: 1px solid hsl(219 11% 69% / 66%);
+    border-bottom-width: 2px;
+    border-radius: 0.33em;
+    font: 500 0.9em/1.5 system-ui, sans-serif;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+  
+  hr {
+    margin: 0.75em 0;
+    height: 1px;
+    border: 0;
+    border-top: 1px solid hsl(0 0% 50% / 25%);
+  }
+  
   p,
   ul,
   ol {
     margin-block: 0.5em;
     min-height: 1px; /* 为了空 p 能空行占高 */
-    font-size: inherit;
     line-height: 1.66;
     
     &:first-child {
@@ -39,8 +74,6 @@ const ScIntl = styled.div`
   ol {
     margin: 0.5em 0 0.5em 1em;
     padding: 0;
-    color: inherit;
-    font-size: inherit;
     
     &:first-child {
       margin-block-start: 0;

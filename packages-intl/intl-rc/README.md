@@ -49,7 +49,7 @@ Second line
 * 🌲 **嵌套列表**：列表项按行首缩进（空格或 Tab）自动嵌套，同一层级类型变化时开启同级新列表；遇到普通段落或分隔线会结束当前列表上下文
 * 🖍 **HTML 与多行可组合**：`lines` 开启时，段落和列表项内部的 HTML 仍按 `html` 选项渲染；`html` 为 `false` 时全部按字面文本输出
 * 🧹 **基础 HTML 清理**：移除 `script` / `style` 标签及其内容，移除 `img` 上的 `onload` / `onerror` 内联事件属性（大小写不敏感）
-* 🎨 **内置最小样式**：`<div class="kcuf-intl">` 内的 `p` / `ul` / `ol` 保持继承字号与行高；无序列表嵌套使用 `disc` / `square` / `circle`，有序列表嵌套使用 `decimal` / `lower-roman`
+* 🎨 **内置最小样式**：`<div class="kcuf-intl">` 内的 `p` / `ul` / `ol` 保持继承字号与行高；无序列表嵌套使用 `disc` / `square` / `circle`，有序列表嵌套使用 `decimal` / `lower-roman`；`strong`、`em`、`code`、`kbd`、`hr` 也有黑白主题通用的默认样式（`code` 与 `kbd` 使用中性灰半透明背景，`hr` 使用中性灰分隔线）
 
 ## API
 
