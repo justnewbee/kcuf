@@ -2,6 +2,8 @@
 
 基于 `@kcuf/intl-factory-core` 的 React 增强版 intl 工厂：在纯文本国际化的基础上，通过 key 上的**指令后缀**（或显式参数）按需支持内联 HTML 和按原始换行渲染多行结构（`p` / `ul` / `ol` / `hr`）。
 
+底层消息格式化由 `@formatjs/intl` 提供，文案遵循 ICU MessageFormat 语法；本包只在其上增加 React 渲染与指令约定。
+
 ## Why
 
 `@kcuf/intl-factory-core` 固定 `ignoreTag: true`，只返回纯文本 `string`，不解析也不渲染任何标签。但实际业务偶尔需要在文案中保留少量有语义的内联标签（如 `<strong>`、`<code>`、`<a>`）或按换行输出列表：
@@ -50,7 +52,7 @@ intl('message!lines'); // → <div class="kcuf-intl">...</div>（ReactElement，
 ## 特性
 
 * ⚡ **继承 core 能力**：locale 归一化、消息回退（`locale` → `defaultLocale` → `en-US`）、TS key 约束、`IntlShape` 成员（`formatNumber`、`formatDate`、`locale` 等）全部来自 `@kcuf/intl-factory-core`
-* 📝 **`!html` 指令**：key 中包含 `!html` 时，文案中的 HTML 会通过 `IntlRc` 渲染（`<span class="kcuf-intl">`）；同时会对 `values` 中的字符串做 HTML 转义，避免插值注入
+* 📝 **`!html` 指令**：key 中包含 `!html` 时，文案中的 HTML 会通过 `IntlRc` 渲染（`<span class="kcuf-intl">`）；`IntlRc` 在渲染前会移除 `script` / `style` 及 `img` 的 `onload` / `onerror` 属性
 * 📄 **`!lines` 指令**：key 中包含 `!lines` 时，文案按 `\n` 拆分为多行并渲染为结构化元素（`<div class="kcuf-intl">` 包裹）：
   - 普通行 → `<p>`
   - 以 `*` 或 `-` 加空格开头 → `<ul><li>`
@@ -84,13 +86,13 @@ intl(id, values?, instructionsOverride?)
 | --- | --- | --- |
 | `id` | `keyof M` | message key，可带指令后缀（如 `'message!html!lines'`） |
 | `values` | `IntlValues \| null` | 插值变量；无变量时可省略或传 `null` |
-| `instructionsOverride` | `{ html?: boolean; lines?: boolean }` | 显式指令，会覆盖 key 中解析出的同名指令 |
+| `instructionsOverride` | `{ html?: boolean; lines?: boolean; shouldEscapeValues?: boolean }` | 显式指令，会覆盖 key 中解析出的同名指令；`shouldEscapeValues` 控制是否转义 `values` |
 
 * 无 `html` 且无 `lines` 指令时返回 `string`
 * 启用任一指令时返回 `ReactElement`（实际渲染为 `@kcuf/intl-rc` 组件）
-* 启用 `html` 指令时，`values` 中的字符串会先做 `&`、`<`、`>` 转义；关闭时原样插入
+* `shouldEscapeValues` 默认为 `false`，`values` 中的字符串按原样插入；设为 `true` 时先对 `&`、`<`、`>` 做转义（不修改原对象）。`!html` 渲染时会经 `sanitizeHtml` 做基础清理，但它不是完整 sanitizer；当插值来自不可信来源时请传入 `shouldEscapeValues: true`，或由调用方自行转义
 * `lines` 指令仅在文案按 `\n` 拆分后多于一行时生效，否则回退到普通文本/HTML 逻辑
-* 返回值同时保留 core 的 `IntlShape` 成员（`formatNumber`、`formatDate`、`locale`、`defaultLocale` 等）；`formatMessage` 与 `$t` 已被移除
+* 返回值同时保留 core 的 `IntlShape` 成员（`formatNumber`、`formatDate`、`locale`、`defaultLocale` 等）以及 `getOriginalMessage(key)`；`formatMessage` 与 `$t` 已被移除
 
 ## 使用示例
 
@@ -135,7 +137,59 @@ intl('greeting/raw'); // 渲染 HTML
 intl('greeting/multi'); // 渲染多行
 ```
 
-### 与 `@kcuf/intl-factory-core` 的关系
+## ICU MessageFormat 与 `@formatjs/intl`
 
-* 只需要纯文本 `string` 时，直接用 `@kcuf/intl-factory-core` 即可，体积更小且不依赖 React / styled-components
-* 文案中需要内联 HTML 或多行列表时，使用本包；富文本渲染由 `@kcuf/intl-rc` 完成
+本包的国际化格式化能力来自 `@formatjs/intl`（通过 `@kcuf/intl-factory-core` 接入），因此 message 直接支持 ICU MessageFormat 的常规与高级语法，无需额外解析库：
+
+* 参数插值：`Hello, {name}!`
+* 数字、百分比、货币、紧凑写法及 skeleton：`{count, number}`、`{ratio, number, percent}`、`{price, number, ::currency/CNY}`、`{views, number, ::compact-short}`
+* 日期与时间：`{ts, date, medium}`、`{ts, time, short}`
+* 复数：`{count, plural, =0 {No items} one {# item} other {# items}}`，支持 `offset` 与 `#` 占位
+* 选择：`{gender, select, male {He} female {She} other {They}}`
+* 序数：`{rank, selectordinal, one {#st} two {#nd} few {#rd} other {#th}}`
+* 嵌套与转义：`select` 内嵌 `plural`、单引号转义字面量 `'{name}'`
+
+更多示例见 Storybook 的 `Icu` story（`stories/story-icu.tsx`）。
+
+注意事项：
+
+* `!html` / `!lines` 是本包在 ICU 之上增加的 key 指令约定，不是 ICU 标准语法
+* 由于 `@kcuf/intl-factory-core` 固定 `ignoreTag: true`，ICU rich text / tag 语法（如 `<b>{name}</b>`）不会被解析，尖括号按字面量输出；需要 HTML 时请使用 `!html` 指令由 `@kcuf/intl-rc` 渲染
+* plural / selectordinal 的分支按 CLDR 的 locale 规则选择（例如 `en-US` 有 `one` / `other`，`zh-CN` 通常只有 `other`）；需要精确匹配数量时使用 `=0`、`=1` 等显式选择器
+* 具体支持的语法与边界与 `@formatjs/intl` 一致；只需要格式化字符串时也可以直接使用 `@formatjs/intl` 或 `@kcuf/intl-factory-core`
+
+## Node 端与非 React 场景
+
+本包返回类型可能是 `ReactElement`，并依赖 React / styled-components（经由 `@kcuf/intl-rc` 渲染 HTML 与多行结构），适合浏览器 React 应用。Node 服务、CLI、构建脚本、测试等不使用 React 的场景请使用 `@kcuf/intl-factory-core`：
+
+* 同样基于 `@formatjs/intl`，完整支持上述 ICU MessageFormat 语法
+* 返回值始终是纯文本 `string`，不引入 React 运行时与 JSX 渲染依赖
+* 同样提供 locale 归一化、消息回退、TS key 约束、`getOriginalMessage`、`shouldEscapeValues` 等能力
+
+```ts
+import intlFactory from '@kcuf/intl-factory-core';
+
+const intl = intlFactory({
+  'en-US': {
+    greeting: 'Hello, {name}!',
+    items: '{count, plural, =0 {No items} one {# item} other {# items}}'
+  },
+  'zh-CN': {
+    greeting: '你好，{name}！',
+    items: '{count, plural, =0 {没有条目} other {# 个条目}}'
+  }
+}, 'zh-CN');
+
+intl('greeting', {
+  name: 'World'
+}); // → '你好，World!'
+intl('items', {
+  count: 3
+}); // → '3 个条目'
+```
+
+### 包之间的关系
+
+* `@kcuf/intl-factory-core`：纯文本、跨环境（含 Node）的格式化核心，无 React 依赖
+* `@kcuf/intl-factory`（本包）：在 core 之上增加 `!html` / `!lines` 指令与 `ReactElement` 返回
+* `@kcuf/intl-rc`：本包实际使用的 React 渲染组件，负责 HTML 清理与多行结构样式
