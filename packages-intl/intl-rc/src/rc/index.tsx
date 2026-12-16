@@ -8,13 +8,16 @@ import {
   IIntlProps
 } from '../types';
 import {
+  CLASS_NAME
+} from '../const';
+import {
   parseLines,
   sanitizeHtml
 } from '../util';
 
 import Lines from './lines';
 
-const ScDiv = styled.div`
+const ScIntl = styled.div`
   p,
   ul,
   ol {
@@ -88,7 +91,7 @@ export default function Intl({
     const arr = text.split('\n');
     
     if (arr.length > 1) {
-      return <ScDiv className="kcuf-intl">
+      return <ScIntl className={CLASS_NAME}>
         {parseLines(arr).map(({
           type,
           items
@@ -97,12 +100,12 @@ export default function Intl({
           items,
           html
         }} />)}
-      </ScDiv>;
+      </ScIntl>;
     }
   }
   
-  if (html && /[<&]/.test(text)) {
-    return <span className="kcuf-intl" dangerouslySetInnerHTML={{
+  if (html && /[<&]/.test(text)) { // 真的是 html
+    return <ScIntl as="span" className={CLASS_NAME} dangerouslySetInnerHTML={{
       __html: sanitizeHtml(text)
     }} />;
   }
