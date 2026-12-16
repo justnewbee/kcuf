@@ -238,7 +238,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
     expect(container.querySelector('i')).toBeNull();
   });
   
-  test('supports explicit instructionsExtra', () => {
+  test('supports explicit instructionsOverride', () => {
     const intl = intlFactory<typeof localeEnUs>(messagesMap);
     const html = render(<>
       {intl('html:without_html', undefined, {
@@ -258,7 +258,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
     expect(lines.container.querySelectorAll('p')).toHaveLength(2);
   });
   
-  test('allows instructionsExtra to override instructions in the key', () => {
+  test('allows instructionsOverride to override instructions in the key', () => {
     const intl = intlFactory<typeof localeEnUs>(messagesMap);
     const htmlOff = render(<>
       {intl('message!html', undefined, {

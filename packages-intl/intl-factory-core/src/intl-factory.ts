@@ -40,7 +40,7 @@ export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TI
     }
   }
   
-  const intl = createIntl({
+  const intlCore = createIntl({
     locale: normalizedLocale,
     defaultLocale: normalizedDefaultLocale,
     messages: {
@@ -49,19 +49,19 @@ export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TI
     }
   }, createIntlCache()); // createIntlCache is optional but recommended for it prevents memory leak
   
-  const t = ((key: keyof M, values?: TIntlValues, escape?: boolean): string => intl.formatMessage({
+  const intl = ((key: keyof M, values?: TIntlValues, escape?: boolean): string => intlCore.formatMessage({
     id: key as string
   }, values && escape ? escapeValues(values) : values, {
     ignoreTag: true
   })) as IIntlFn<M>;
   
-  for (const k in intl) {
+  for (const k in intlCore) {
     if (k === 'formatMessage' || k === '$t') {
       continue;
     }
     
-    (t as unknown as Record<string, unknown>)[k] = intl[k as keyof typeof intl];
+    (intl as unknown as Record<string, unknown>)[k] = intlCore[k as keyof typeof intlCore];
   }
   
-  return t;
+  return intl;
 }

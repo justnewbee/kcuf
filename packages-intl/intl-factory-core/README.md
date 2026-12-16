@@ -49,6 +49,8 @@ intl.formatMessage({
   id: 'greeting_{name}'
 }, {
   name: 'World'
+}, {
+  ignoreTag: true
 }); // → '你好，World!'
 
 intl.formatMessage({
@@ -63,6 +65,8 @@ intl.formatMessage({
 * 🌐 **locale 归一化**：`locale`、`defaultLocale` 以及 messagesMap 的 key 都会先经过预处理和规范化，`zh_CN`、`zhCN`、`ZH-hant-tw` 等写法都能正确匹配
 * 🔁 **消息回退**：查找顺序为 `locale` → `defaultLocale` → `en-US`，当前 locale 缺失的文案会由兜底 locale 补上
 * 🧩 **保留 IntlShape 能力**：返回的 `intl` 同时是 `IntlShape`，可直接使用 `formatNumber`、`formatDate`、`locale` 等成员；仅移除了 `formatMessage` 及其别名 `$t`，因为 `intl` 本身就是它们的简化
+* 🚫 **无标签解析**：内部固定传入 `ignoreTag: true`，不做 HTML/JSX 富文本解析，message 中的 `<b>{name}</b>` 会原样输出为字面量文本，`{name}` 的取值也会按字面插入而不被当作标签解析
+* 🛡️ **可选 HTML 转义**：第三个参数 `escape` 为 `true` 时，会先对字符串类型的 `values` 属性做 `&`、`<`、`>` 转义再插值（不修改原对象）；默认为 `false`，取值按原样插入
 
 ## API
 
@@ -77,7 +81,28 @@ intl.formatMessage({
 返回值 `intl` 是可调用的 `IntlShape`：
 
 ```ts
-intl('greeting_{name}', { name: 'World' }); // 对应当前 locale 的文案
+intl('greeting_{name}', {
+  name: 'World'
+});
+intl('greeting_{name}', {
+  name: '<b>World</b>'
+}, true); // → 'Hello, &lt;b&gt;World&lt;/b&gt;!'（转义取值）
 intl.locale; // 归一化后的 locale
 intl.formatNumber(1234.5); // 复用 IntlShape 的格式化能力
 ```
+
+`intl(key, values?, escape?)` 的第三个参数 `escape` 默认为 `false`；由于内部固定 `ignoreTag: true`，message 模板与 `values` 中的标签都不会被解析，需要输出到 HTML 时请按需开启 `escape` 自行转义取值。
+
+## FAQ
+
+### 为什么强制 `ignoreTag: true`？
+
+`@formatjs/intl` 的 `formatMessage` 默认 `ignoreTag: false`，会把 message 模板中的 `<b>{name}</b>` 当成嵌套标签解析，且必须在 values 中传入相关值，否则报错如「The intl string context variable "em" was not provided to the string」。
+
+且富文本场景下返回 `ReactNode` 数组和 React 元素，而不是纯字符串。
+
+因此，我们固定关闭标签解析，固定 **返回值稳定为 `string`**：`intl(...)` 的类型签名是返回 `string`，在非 React 环境（Node、工具脚本等）也不会因标签解析产生差异或告警。
+
+### 如何支持富文本
+
+用 `@kcuf/intl-factory`。

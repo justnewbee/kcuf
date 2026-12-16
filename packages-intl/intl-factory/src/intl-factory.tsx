@@ -25,7 +25,7 @@ export default function intlFactory<M extends IntlMessagesBase>(messagesMap: Int
   htmlInstruction = 'html',
   linesInstruction = 'lines'
 }: IIntlFactoryOptions = {}): IIntlX<M> {
-  const intlCore = intlFactoryCore(messagesMap, locale, defaultLocale);
+  const intl = intlFactoryCore(messagesMap, locale, defaultLocale);
   
   /**
    * 检查 id 是否有特殊指令
@@ -39,15 +39,15 @@ export default function intlFactory<M extends IntlMessagesBase>(messagesMap: Int
     };
   }
   
-  const t = ((id: keyof M, values?: IntlValues | null, instructionsExtra?: IIntlInstructions): string | ReactElement => {
+  const intlX = ((id: keyof M, values?: IntlValues | null, instructionsOverride?: IIntlInstructions): string | ReactElement => {
     const {
       lines,
       html
     } = {
       ...checkIdForInstructions(id as string),
-      ...instructionsExtra
+      ...instructionsOverride
     };
-    const text = values ? intlCore(id, values, html) : intlCore(id);
+    const text = values ? intl(id, values, html) : intl(id);
     
     if (!html && !lines) { // 没有特殊处理
       return text;
@@ -60,9 +60,9 @@ export default function intlFactory<M extends IntlMessagesBase>(messagesMap: Int
     }} />;
   }) as IIntlX<M>;
   
-  for (const k in intlCore) {
-    (t as unknown as Record<string, unknown>)[k] = intlCore[k as keyof typeof intlCore];
+  for (const k in intl) {
+    (intlX as unknown as Record<string, unknown>)[k] = intl[k as keyof typeof intl];
   }
   
-  return t;
+  return intlX;
 }

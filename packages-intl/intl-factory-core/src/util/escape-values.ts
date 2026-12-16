@@ -7,11 +7,11 @@ export default function escapeValues(values: TIntlValues): TIntlValues {
     ...values
   };
   
-  for (const key in sanitized) {
-    const value = sanitized[key];
+  for (const k in sanitized) {
+    const value = sanitized[k];
     
     if (typeof value === 'string') {
-      sanitized[key] = value.replace(/&/g, '&amp;')
+      sanitized[k] = value.replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;');
     }
