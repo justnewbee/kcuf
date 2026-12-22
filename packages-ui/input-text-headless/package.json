@@ -32,7 +32,7 @@
     "@types/react": "^19.3.4",
     "babel-plugin-react-compiler": "^1.0.0",
     "react": "^19.3.1",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
@@ -43,7 +43,7 @@
     "@kcuf-hook/use-controllable": "workspace:^",
     "@kcuf-hook/use-is-unmounted": "workspace:^",
     "@kcuf/mere-dom": "workspace:^",
-    "immer": "^11.2.14"
+    "immer": "^11.2.16"
   },
   "scripts": {
     "start": "storybook dev -p 6006",

@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reduceSetMounted from './reduce-set-mounted';
 import reduceSetStatus from './reduce-set-status';

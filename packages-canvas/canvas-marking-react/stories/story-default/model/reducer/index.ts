@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reduceToggleDestroyed from './reduce-toggle-destroyed';
 import reduceToggleDebugEvents from './reduce-toggle-debug-events';

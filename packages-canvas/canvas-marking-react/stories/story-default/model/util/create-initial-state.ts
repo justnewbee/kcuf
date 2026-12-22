@@ -1,9 +1,9 @@
 import {
-  IModelState
-} from '../types';
-import {
   EDataType
 } from '../enum';
+import {
+  IModelState
+} from '../types';
 
 import getDataImage from './get-data-image';
 import getDataMarkings from './get-data-markings';

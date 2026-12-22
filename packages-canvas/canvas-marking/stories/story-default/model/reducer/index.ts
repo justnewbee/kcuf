@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reduceSetEverInit from './reduce-set-ever-init';
 import reduceSetCanvasMarking from './reduce-set-marking-stage';

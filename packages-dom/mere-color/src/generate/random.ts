@@ -1,9 +1,9 @@
 import {
-  toColorString
-} from '../util';
-import {
   EColorNotation
 } from '../enum';
+import {
+  toColorString
+} from '../util';
 
 export default function random(format: `${EColorNotation}` = EColorNotation.HEX): string {
   return toColorString({

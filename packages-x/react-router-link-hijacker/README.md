@@ -20,6 +20,14 @@
 
 为了兼顾开发体验和用户体验，你需要这个组件。
 
+## Install
+
+```bash
+pnpm add @kcuf/react-router-link-hijacker
+```
+
+需要 `react` >= 19 与 `react-router` >= 7（见 peerDependencies）。
+
 ## How to Use
 
 ### 引入组件
@@ -33,31 +41,68 @@ import ReactRouterClickHijacker from '@kcuf/react-router-link-hijacker';
 <ReactRouterClickHijacker />
 ```
 
-### 修改已有代码
+### 改造已有代码
 
-* 清理使用 `<Link>`、`<NavLink>`，用纯 `a` 或其他组件
-* 清理使用 `useNavigate` 的点击事件，并修改对应的 DOM，转换为链接
+* 把 `<Link>`、`<NavLink>` 换回普通的 `<a href="...">`，或其他能透传 `href` 的组件（如封装的 `Button`）
+* 把靠 `useNavigate` 点击跳转的地方，改成真正的链接 `<a href="...">`
+
+改完后，只要渲染了本组件，这些链接就会自动走 `react-router` 软跳转：不用再逐个 `preventDefault`，不会漏掉传入的 `onClick`，也不会重复堆历史。
+
+### 非 `<a>` 标签用 `data-route-path`
+
+载体不是 `<a>`（如 `div`、`button`，或内部不便嵌套 `<a>` 的组件）时，给它加 `data-route-path` 即可当成路由链接：
+
+```tsx
+<div data-route-path="/foo/bar">点我跳转</div>
+```
+
+> `data-route-path` 仅作用于非 `<a>` 元素；`<a>` 请直接写 `href`，以避开 `<a>` 不可嵌套的问题。
+
+## Props
+
+```ts
+interface IReactRouterClickHijackerProps {
+  /**
+   * 命中则跳过劫持，先于内置判断执行
+   */
+  ignore?(el: HTMLElement): boolean;
+}
+```
+
+## 数据属性
+
+| 属性 | 作用于 | 说明 |
+| --- | --- | --- |
+| `href` | `<a>` | 跳转地址 |
+| `data-route-path` | 非 `<a>` | 跳转地址（`<a>` 请改用 `href`） |
+| `data-route-replace` | 任意元素 | 用 `replace` 替代 `push`，不新增历史 |
+| `data-route-not` | `<a>` | 强制不作为路由，降级为普通链接 |
+| `data-click-hijack-ignore` | 任意元素 | 彻底绕过劫持（继承自 `@kcuf/click-hijacker`） |
 
 ## FAQ
 
-## ❓ 不期望被当成路由链接怎么办？
+### ❓ 哪些情况不会被当成路由？
 
-默认情况下，用户按住 `Meta` 键点击（Win `Ctrl`、Mac `Cmd`），并且以下链接不会被当成路由：
+以下链接保持原生行为，不会被劫持：
 
-1. 外链
-2. 带 `target` 属性（不论值）
-3. 带 `download` 属性（下载链接）
-4. 带 `data-route-not` 属性
+* 按住 `Cmd` / `Meta` 键点击
+* 没有跳转地址：`<a>` 缺 `href`，或非 `<a>` 缺 `data-route-path`
+* 外链 / 跨域：以 `//`、`http://`、`https://` 开头，或与当前页面不同源（协议、host 任一不一致）
+* `<a>` 带 `target`（不论值）或 `download` 属性
+* `<a>` 带 `data-route-not` 属性
+* 元素带 `data-click-hijack-ignore`，或命中 `ignore` 属性
 
-以上情况，链接的行为如同原生。
+### ❓ 同一个链接点很多次会堆历史吗？
 
-## ❓ 如何 `replace` 而非 `push`？
+不会。当目标与当前 `pathname`、`search`、`hash` 完全相同时会跳过跳转，避免在浏览器历史里塞入重复项。
 
-加上 `data-route-replace` 属性。
+### ❓ 如何 `replace` 而非 `push`？
 
-## ❓ `NavLink` 的 `active` 状态怎么搞？
+给元素加上 `data-route-replace` 属性。
 
-如果你用了 `NavLink`，且依赖其 `.active` 做样式，可以使用 `matchPath`。
+### ❓ `NavLink` 的 `active` 状态怎么搞？
+
+如果你依赖 `NavLink` 的 `.active` 做样式，改用 `matchPath` 自行判断：
 
 ```ts
 const {

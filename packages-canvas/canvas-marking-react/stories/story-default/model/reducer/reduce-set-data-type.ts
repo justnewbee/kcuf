@@ -3,11 +3,11 @@ import {
 } from 'immer';
 
 import {
-  IModelState
-} from '../types';
-import {
   EDataType
 } from '../enum';
+import {
+  IModelState
+} from '../types';
 import {
   getDataImage,
   getDataMarkings

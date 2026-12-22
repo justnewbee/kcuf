@@ -31,7 +31,7 @@
     "@kcuf/ts-config": "workspace:^",
     "@types/react": "^19.3.4",
     "react": "^19.3.1",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {

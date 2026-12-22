@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reduceToggleDark from './reduce-toggle-dark';
 import reduceToggleText from './reduce-toggle-text';

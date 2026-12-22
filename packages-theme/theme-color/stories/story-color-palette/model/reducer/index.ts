@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reduceSetDark from './reduce-set-dark';
 import reduceSetSaturation from './reduce-set-saturation';

@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reducePushActiveCode from './reduce-push-active-code';
 import reducePullActiveCode from './reduce-pull-active-code';

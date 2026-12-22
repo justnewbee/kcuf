@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reduceSetColorInput from './reduce-set-color-input';
 import reduceSetColorAlpha from './reduce-set-color-alpha';

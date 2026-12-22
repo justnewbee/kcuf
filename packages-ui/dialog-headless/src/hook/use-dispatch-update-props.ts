@@ -1,9 +1,9 @@
 import {
-  IDialogPropsMutable
-} from '../types';
-import {
   EAction
 } from '../enum';
+import {
+  IDialogPropsMutable
+} from '../types';
 
 import useModelDispatch from './_use-model-dispatch';
 

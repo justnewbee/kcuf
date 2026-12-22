@@ -1,10 +1,10 @@
 import {
+  EAction
+} from '../enum';
+import {
   IModelState,
   TModelAction
 } from '../types';
-import {
-  EAction
-} from '../enum';
 
 import reduceSetDomDialog from './reduce-set-dom-dialog';
 import reduceSetDomDialogContent from './reduce-set-dom-dialog-content';

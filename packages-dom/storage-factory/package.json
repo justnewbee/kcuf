@@ -30,7 +30,7 @@
     "@kcuf/ts-config": "workspace:^",
     "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^31.3.0",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
