@@ -11,7 +11,7 @@ export default function condition(el: HTMLElement, e: MouseEvent): IHijackResult
   
   if (el.tagName === 'A') {
     // 忽略 Meta 点击、下载、有 target 的和带特定属性的
-    if (e.metaKey || el.getAttribute('download') || el.getAttribute('target') || el.hasAttribute(DATA_ROUTE_NOT)) {
+    if (e.metaKey || el.hasAttribute('download') || el.getAttribute('target') || el.hasAttribute(DATA_ROUTE_NOT)) {
       return;
     }
     
