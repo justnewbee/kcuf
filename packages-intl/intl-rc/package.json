@@ -1,6 +1,6 @@
 {
   "name": "@kcuf/intl-rc",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Intl component for transforming text into possible HTML.",
   "keywords": [
     "intl",

@@ -4,6 +4,7 @@
   "description": "Helpers for intl.",
   "keywords": [
     "intl",
+    "helper",
     "locale"
   ],
   "license": "MIT",

@@ -141,7 +141,25 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
     expect(container.querySelector('.kcuf-intl')).toBeNull();
   });
   
-  test('escapes values before inserting them into HTML messages', () => {
+  test('escapes values before inserting them into HTML messages when shouldEscapeValues is true', () => {
+    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const {
+      container
+    } = render(<>
+      {intl('hello:{user}!html', {
+        user: '<img src="x" onerror="alert(1)">'
+      }, {
+        shouldEscapeValues: true
+      })}
+    </>);
+    const span = container.querySelector('span.kcuf-intl');
+    
+    expect(span?.innerHTML).toContain('&lt;img src="x" onerror="alert(1)"&gt;');
+    expect(span?.textContent).toBe('Hello, <img src="x" onerror="alert(1)">!');
+    expect(container.querySelector('img')).toBeNull();
+  });
+  
+  test('does not escape values before inserting them into HTML messages by default', () => {
     const intl = intlFactory<typeof localeEnUs>(messagesMap);
     const {
       container
@@ -151,10 +169,11 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
       })}
     </>);
     const span = container.querySelector('span.kcuf-intl');
+    const img = container.querySelector('img');
     
-    expect(span?.innerHTML).toContain('&lt;img src="x" onerror="alert(1)"&gt;');
-    expect(span?.textContent).toBe('Hello, <img src="x" onerror="alert(1)">!');
-    expect(container.querySelector('img')).toBeNull();
+    expect(span?.innerHTML).toBe('Hello, <img src="x">!');
+    expect(img).not.toBeNull();
+    expect(img?.getAttribute('onerror')).toBeNull();
   });
   
   test('renders HTML tags in messages together with values without formatjs errors', () => {
@@ -222,13 +241,15 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
     expect(container.querySelector('ol em')?.textContent).toBe('Ordered');
   });
   
-  test('escapes values before inserting them into HTML lines', () => {
+  test('escapes values before inserting them into HTML lines when shouldEscapeValues is true', () => {
     const intl = intlFactory<typeof localeEnUs>(messagesMap);
     const {
       container
     } = render(<>
       {intl('hello:{user}!html!lines', {
         user: '<i>World</i>'
+      }, {
+        shouldEscapeValues: true
       })}
     </>);
     const paragraphs = container.querySelectorAll('p');
