@@ -1,3 +1,7 @@
+import {
+  normalizeLocale
+} from '@kcuf/intl-helper';
+
 const SECOND = 1000;
 const MINUTE = 60 * SECOND;
 const HOUR = 60 * MINUTE;
@@ -14,7 +18,7 @@ export default function formatDuration(duration: number, locale = 'en-US'): stri
   const milliseconds = duration % SECOND;
   
   try {
-    return new Intl.DurationFormat(locale, {
+    return new Intl.DurationFormat(normalizeLocale(locale), {
       style: 'narrow'
     }).format({
       days,

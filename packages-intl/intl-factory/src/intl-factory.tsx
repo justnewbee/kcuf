@@ -26,7 +26,10 @@ export default function intlFactory<M extends IntlMessagesBase>(messagesMap: Int
   htmlInstruction = 'html',
   linesInstruction = 'lines'
 }: IIntlFactoryOptions = {}): IIntlFnX<M> {
-  const intl = intlFactoryCore(messagesMap, locale, defaultLocale);
+  const intl = intlFactoryCore(messagesMap, {
+    locale,
+    defaultLocale
+  });
   
   /**
    * 检查 id 是否有特殊指令

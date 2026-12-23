@@ -4,6 +4,8 @@ import {
 } from '@formatjs/intl';
 import {
   IntlValues,
+  DEFAULT_LOCALE,
+  detectLocale,
   normalizeLocale,
   escapeIntlValues
 } from '@kcuf/intl-helper';
@@ -11,19 +13,20 @@ import {
 import {
   TIntlMessagesBase,
   TIntlMessagesMap,
+  IIntlFactoryOptions,
   IIntlFn
 } from './types';
-import {
-  DEFAULT_LOCALE
-} from './const';
 import {
   resolveMessages,
   durationFromMilliseconds
 } from './util';
 
-export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TIntlMessagesMap<M>, locale = DEFAULT_LOCALE, defaultLocale = DEFAULT_LOCALE): IIntlFn<M> {
-  const normalizedLocale = normalizeLocale(locale);
-  const normalizedDefaultLocale = normalizeLocale(defaultLocale);
+export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TIntlMessagesMap<M>, {
+  locale,
+  defaultLocale
+}: IIntlFactoryOptions = {}): IIntlFn<M> {
+  const normalizedLocale = locale ? normalizeLocale(locale) : detectLocale();
+  const normalizedDefaultLocale = defaultLocale ? normalizeLocale(defaultLocale) : DEFAULT_LOCALE;
   const resolvedMessages = resolveMessages(messagesMap, normalizedLocale, normalizedDefaultLocale);
   
   const intlCore = createIntl({

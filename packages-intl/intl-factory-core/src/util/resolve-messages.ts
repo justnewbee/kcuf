@@ -1,10 +1,8 @@
 import {
+  DEFAULT_LOCALE,
   normalizeLocale
 } from '@kcuf/intl-helper';
 
-import {
-  DEFAULT_LOCALE
-} from '../const';
 import {
   TIntlMessagesBase,
   TIntlMessagesMap

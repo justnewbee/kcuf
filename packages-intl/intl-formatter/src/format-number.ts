@@ -1,4 +1,8 @@
 import {
+  normalizeLocale
+} from '@kcuf/intl-helper';
+
+import {
   formatNumberFallback,
   getFormatNumberOptions
 } from './util';
@@ -10,7 +14,7 @@ export default function formatNumber(n: number, options?: number | Intl.NumberFo
   const numberFormatOptions = getFormatNumberOptions(options);
   
   try {
-    return new Intl.NumberFormat(locale, numberFormatOptions).format(n);
+    return new Intl.NumberFormat(normalizeLocale(locale), numberFormatOptions).format(n);
   } catch (_err) {
     return formatNumberFallback(n, numberFormatOptions?.maximumFractionDigits);
   }

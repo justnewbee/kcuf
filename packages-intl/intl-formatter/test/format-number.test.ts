@@ -14,6 +14,8 @@ describe('formatNumber(n: number, options?: number | Intl.NumberFormatOptions, l
     expect(formatNumber(-1234.5)).toBe('-1,234.5');
     expect(formatNumber(1234567.891)).toBe('1,234,567.891');
     expect(formatNumber(1234.567, undefined, 'de-DE')).toBe('1.234,567');
+    expect(formatNumber(1234.567, undefined, 'de_DE')).toBe('1.234,567');
+    expect(formatNumber(1234.567, undefined, 'deDE')).toBe('1.234,567');
   });
   
   test('accepts precision as a number', () => {

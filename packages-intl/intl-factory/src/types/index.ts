@@ -5,12 +5,11 @@ import {
 import {
   IntlValues,
   IntlMessagesBase,
+  IntlFactoryOptions,
   IntlFn
 } from '@kcuf/intl-factory-core';
 
-export interface IIntlFactoryOptions {
-  locale?: string;
-  defaultLocale?: string;
+export interface IIntlFactoryOptions extends IntlFactoryOptions {
   instructionSeparator?: string;
   htmlInstruction?: string;
   linesInstruction?: string;

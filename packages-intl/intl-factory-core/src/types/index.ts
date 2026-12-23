@@ -10,8 +10,12 @@ export type TIntlMessagesBase = Record<string, string>;
 
 export type TIntlMessagesMap<M extends TIntlMessagesBase> = Record<string, M>;
 
-export interface IIntlCore extends Omit<IntlShape, 'formatMessage' | '$t' | 'formatDuration' | 'formatDurationToParts'> {
+export interface IIntlFactoryOptions {
+  locale?: string;
+  defaultLocale?: string;
 }
+
+export interface IIntlCore extends Omit<IntlShape, 'formatMessage' | '$t' | 'formatDuration' | 'formatDurationToParts'> {}
 
 export interface IIntlFn<M extends TIntlMessagesBase> extends IIntlCore {
   (key: keyof M): string;

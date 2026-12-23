@@ -14,6 +14,8 @@ describe('formatDate(date: Date, format?: TDateFormat, locale?: string): string'
   test('formats date', () => {
     expect(formatDate(date, 'date')).toBe('Sep 12, 2021');
     expect(formatDate(date, 'date', 'zh-CN')).toBe('2021年9月12日');
+    expect(formatDate(date, 'date', 'zh_CN')).toBe('2021年9月12日');
+    expect(formatDate(date, 'date', 'zhCN')).toBe('2021年9月12日');
   });
   
   test('formats time with 24-hour cycle', () => {

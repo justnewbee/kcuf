@@ -25,6 +25,8 @@ describe('formatDuration(duration: number, locale?: string): string', () => {
   
   test('formats for the locale', () => {
     expect(formatDuration(90061000, 'zh-CN')).toBe('1天1小时1分钟1秒');
+    expect(formatDuration(90061000, 'zh_CN')).toBe('1天1小时1分钟1秒');
+    expect(formatDuration(90061000, 'zhCN')).toBe('1天1小时1分钟1秒');
   });
   
   test('falls back when Intl.DurationFormat is unavailable or the locale is invalid', () => {

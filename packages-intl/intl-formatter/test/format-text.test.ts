@@ -8,7 +8,7 @@ import {
   formatText
 } from '../src';
 
-describe('formatText(text: string, values?: object, escapeValues?: boolean): string', () => {
+describe('formatText(text: string, values?: IntlValues, escapeValues?: boolean): string', () => {
   test('replaces placeholders with values', () => {
     expect(formatText('Hello, {name}!', {
       name: 'World'
@@ -56,5 +56,16 @@ describe('formatText(text: string, values?: object, escapeValues?: boolean): str
     expect(formatText('{v}', {
       v: 0
     }, true)).toBe('0');
+  });
+  
+  test('does not mutate the original values when escaping', () => {
+    const values = {
+      v: '<b>World</b>'
+    };
+    
+    expect(formatText('{v}', values, true)).toBe('&lt;b&gt;World&lt;/b&gt;');
+    expect(values).toEqual({
+      v: '<b>World</b>'
+    });
   });
 });

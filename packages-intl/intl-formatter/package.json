@@ -44,6 +44,7 @@
     "@babel/runtime": ">=7.0.0"
   },
   "dependencies": {
+    "@kcuf/intl-helper": "workspace:^",
     "lodash": "^4.18.1"
   },
   "scripts": {

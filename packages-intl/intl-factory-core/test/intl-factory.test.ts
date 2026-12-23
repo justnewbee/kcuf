@@ -33,7 +33,9 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   });
   
   test('formats messages with the given locale', () => {
-    const intl = intlFactory(messagesMap, 'zh-CN');
+    const intl = intlFactory(messagesMap, {
+      locale: 'zh-CN'
+    });
     
     expect(intl('greeting', {
       name: '世界'
@@ -61,7 +63,9 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
       zh_CN: {
         greeting: '你好，{name}!'
       }
-    }, 'zhCN');
+    }, {
+      locale: 'zhCN'
+    });
     
     expect(intl('greeting', {
       name: '世界'
@@ -69,7 +73,10 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   });
   
   test('prefers the given locale over the default locale', () => {
-    const intl = intlFactory(messagesMap, 'zh-TW', 'zh-CN');
+    const intl = intlFactory(messagesMap, {
+      locale: 'zh-TW',
+      defaultLocale: 'zh-CN'
+    });
     
     expect(intl('greeting', {
       name: '世界'
@@ -78,7 +85,10 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   });
   
   test('falls back to the given default locale', () => {
-    const intl = intlFactory(messagesMap, 'fr-FR', 'zh-CN');
+    const intl = intlFactory(messagesMap, {
+      locale: 'fr-FR',
+      defaultLocale: 'zh-CN'
+    });
     
     expect(intl('greeting', {
       name: '世界'
@@ -87,7 +97,10 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   });
   
   test('falls back to en-US messages when no default locale matches', () => {
-    const intl = intlFactory(messagesMap, 'fr-FR', 'fr-FR');
+    const intl = intlFactory(messagesMap, {
+      locale: 'fr-FR',
+      defaultLocale: 'fr-FR'
+    });
     
     expect(intl('greeting', {
       name: 'World'
@@ -96,7 +109,9 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   });
   
   test('exposes IntlShape members on the returned function', () => {
-    const intl = intlFactory(messagesMap, 'zh-CN');
+    const intl = intlFactory(messagesMap, {
+      locale: 'zh-CN'
+    });
     
     expect(typeof intl).toBe('function');
     expect(intl.locale).toBe('zh-CN');
@@ -106,14 +121,18 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   });
   
   test('does not expose formatMessage or $t', () => {
-    const intl = intlFactory(messagesMap, 'zh-CN');
+    const intl = intlFactory(messagesMap, {
+      locale: 'zh-CN'
+    });
     
     expect('formatMessage' in intl).toBe(false);
     expect('$t' in intl).toBe(false);
   });
   
   test('formats date time with formatDateTime', () => {
-    const intl = intlFactory(messagesMap, 'zh-CN');
+    const intl = intlFactory(messagesMap, {
+      locale: 'zh-CN'
+    });
     const date = new Date(2026, 11, 16, 10, 30, 5);
     
     expect(intl.formatDateTime(date)).toBe('2026/12/16 10:30');
@@ -121,7 +140,9 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   
   test('formats duration in milliseconds with formatDuration', () => {
     const enIntl = intlFactory(messagesMap);
-    const zhIntl = intlFactory(messagesMap, 'zh-CN');
+    const zhIntl = intlFactory(messagesMap, {
+      locale: 'zh-CN'
+    });
     
     expect(enIntl.formatDuration(0)).toBe('');
     expect(enIntl.formatDuration(999)).toBe('999ms');
@@ -165,7 +186,9 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   });
   
   test('falls back to the key itself when the message does not exist', () => {
-    const intl = intlFactory(messagesMap, 'zh-CN');
+    const intl = intlFactory(messagesMap, {
+      locale: 'zh-CN'
+    });
     const errorSpy = vi.spyOn(console, 'error').mockImplementation(() => undefined);
     
     expect(intl('missing' as never)).toBe('missing');
