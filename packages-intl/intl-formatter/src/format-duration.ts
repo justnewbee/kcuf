@@ -1,5 +1,5 @@
 import {
-  normalizeLocale
+  resolveLocale
 } from '@kcuf/intl-helper';
 
 const SECOND = 1000;
@@ -10,7 +10,7 @@ const DAY = 24 * HOUR;
 /**
  * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DurationFormat
  */
-export default function formatDuration(duration: number, locale = 'en-US'): string {
+export default function formatDuration(duration: number, locale?: string): string {
   const days = Math.floor(duration / DAY);
   const hours = Math.floor((duration % DAY) / HOUR);
   const minutes = Math.floor((duration % DAY % HOUR) / MINUTE);
@@ -18,7 +18,7 @@ export default function formatDuration(duration: number, locale = 'en-US'): stri
   const milliseconds = duration % SECOND;
   
   try {
-    return new Intl.DurationFormat(normalizeLocale(locale), {
+    return new Intl.DurationFormat(resolveLocale(locale), {
       style: 'narrow'
     }).format({
       days,

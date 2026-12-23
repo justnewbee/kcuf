@@ -1,10 +1,6 @@
-import {
-  DEFAULT_LOCALE
-} from '../const';
+import resolveLocale from './resolve-locale';
 
-import normalizeLocale from './normalize-locale';
-
-export default function detectLocale(fallbackLocale = DEFAULT_LOCALE): string {
+export default function detectLocale(fallbackLocale?: string): string {
   let locale;
   
   if (typeof navigator !== 'undefined') { // node ≥21.2.0
@@ -17,5 +13,7 @@ export default function detectLocale(fallbackLocale = DEFAULT_LOCALE): string {
     }
   }
   
-  return normalizeLocale(locale ?? fallbackLocale);
+  locale ||= fallbackLocale;
+  
+  return resolveLocale(locale);
 }

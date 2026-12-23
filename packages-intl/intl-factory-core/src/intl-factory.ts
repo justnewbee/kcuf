@@ -7,6 +7,7 @@ import {
   DEFAULT_LOCALE,
   detectLocale,
   normalizeLocale,
+  resolveLocale,
   escapeIntlValues
 } from '@kcuf/intl-helper';
 
@@ -26,7 +27,7 @@ export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TI
   defaultLocale
 }: IIntlFactoryOptions = {}): IIntlFn<M> {
   const normalizedLocale = locale ? normalizeLocale(locale) : detectLocale();
-  const normalizedDefaultLocale = defaultLocale ? normalizeLocale(defaultLocale) : DEFAULT_LOCALE;
+  const normalizedDefaultLocale = defaultLocale ? resolveLocale(defaultLocale) : DEFAULT_LOCALE;
   const resolvedMessages = resolveMessages(messagesMap, normalizedLocale, normalizedDefaultLocale);
   
   const intlCore = createIntl({
