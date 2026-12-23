@@ -5,12 +5,12 @@ import {
 } from 'vitest';
 
 import {
-  escapeValues
-} from '../src/util';
+  escapeIntlValues
+} from '../src';
 
-describe('escapeValues(values: TIntlValues): TIntlValues', () => {
+describe('escapeIntlValues(values: TIntlValues): TIntlValues', () => {
   test('escapes &, < and > in string values', () => {
-    expect(escapeValues({
+    expect(escapeIntlValues({
       html: '<b>World</b> & friends'
     })).toEqual({
       html: '&lt;b&gt;World&lt;/b&gt; &amp; friends'
@@ -18,7 +18,7 @@ describe('escapeValues(values: TIntlValues): TIntlValues', () => {
   });
 
   test('escapes & before < and > so entities are escaped too', () => {
-    expect(escapeValues({
+    expect(escapeIntlValues({
       entity: '&lt;b&gt;'
     })).toEqual({
       entity: '&amp;lt;b&amp;gt;'
@@ -26,7 +26,7 @@ describe('escapeValues(values: TIntlValues): TIntlValues', () => {
   });
 
   test('leaves number, boolean and other keys untouched', () => {
-    expect(escapeValues({
+    expect(escapeIntlValues({
       count: 3,
       flag: true,
       name: '<i>x</i>'
@@ -41,7 +41,7 @@ describe('escapeValues(values: TIntlValues): TIntlValues', () => {
     const values = {
       name: '<b>World</b>'
     };
-    const escaped = escapeValues(values);
+    const escaped = escapeIntlValues(values);
 
     expect(escaped).toEqual({
       name: '&lt;b&gt;World&lt;/b&gt;'

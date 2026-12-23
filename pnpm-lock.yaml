@@ -2309,6 +2309,9 @@ importers:
       '@formatjs/intl':
         specifier: ^6.2.3
         version: 6.2.3
+      '@kcuf/intl-helper':
+        specifier: workspace:^
+        version: link:../intl-helper
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -2371,6 +2374,43 @@ importers:
       '@types/lodash':
         specifier: ^4.17.28
         version: 4.17.28
+      '@vitest/coverage-v8':
+        specifier: ^5.1.2
+        version: 5.1.2(vitest@5.1.2)
+      rimraf:
+        specifier: ^6.1.6
+        version: 6.1.6
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^5.1.2
+        version: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+
+  packages-intl/intl-helper:
+    dependencies:
+      '@babel/runtime':
+        specifier: '>=7.0.0'
+        version: 7.29.10
+    devDependencies:
+      '@babel/cli':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))
+      '@babel/core':
+        specifier: ^7.29.7
+        version: 7.29.7(supports-color@8.1.1)
+      '@babel/plugin-transform-runtime':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-env':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@babel/preset-typescript':
+        specifier: ^7.29.7
+        version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
+      '@kcuf/ts-config':
+        specifier: workspace:^
+        version: link:../../packages-config/ts-config
       '@vitest/coverage-v8':
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)

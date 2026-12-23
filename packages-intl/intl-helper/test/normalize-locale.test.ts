@@ -6,7 +6,7 @@ import {
 
 import {
   normalizeLocale
-} from '../src/util';
+} from '../src';
 
 describe('normalizeLocale(locale: string): string', () => {
   test('canonicalizes valid locales with Intl', () => {

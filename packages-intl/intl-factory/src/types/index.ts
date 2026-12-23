@@ -3,8 +3,8 @@ import {
 } from 'react';
 
 import {
-  IntlMessagesBase,
   IntlValues,
+  IntlMessagesBase,
   IntlFn
 } from '@kcuf/intl-factory-core';
 

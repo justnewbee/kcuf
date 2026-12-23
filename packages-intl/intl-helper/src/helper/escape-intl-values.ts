@@ -2,7 +2,7 @@ import {
   TIntlValues
 } from '../types';
 
-export default function escapeValues(values: TIntlValues): TIntlValues {
+export default function escapeIntlValues(values: TIntlValues): TIntlValues {
   const sanitized = {
     ...values
   };

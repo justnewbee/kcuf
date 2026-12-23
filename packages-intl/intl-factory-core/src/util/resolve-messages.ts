@@ -1,12 +1,14 @@
 import {
+  normalizeLocale
+} from '@kcuf/intl-helper';
+
+import {
   DEFAULT_LOCALE
 } from '../const';
 import {
   TIntlMessagesBase,
   TIntlMessagesMap
 } from '../types';
-
-import normalizeLocale from './normalize-locale';
 
 /**
  * 解析并合并目标 locale 与兜底 locale 的 messages

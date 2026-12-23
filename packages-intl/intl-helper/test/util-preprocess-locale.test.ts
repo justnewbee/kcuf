@@ -4,7 +4,9 @@ import {
   expect
 } from 'vitest';
 
-import preprocessLocale from '../src/util/preprocess-locale';
+import {
+  preprocessLocale
+} from '../src/util';
 
 describe('preprocessLocale(locale: string): string', () => {
   test('trims surrounding whitespace', () => {

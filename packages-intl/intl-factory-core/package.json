@@ -40,7 +40,8 @@
     "@babel/runtime": ">=7.0.0"
   },
   "dependencies": {
-    "@formatjs/intl": "^6.2.3"
+    "@formatjs/intl": "^6.2.3",
+    "@kcuf/intl-helper": "workspace:^"
   },
   "scripts": {
     "build:clean": "rimraf dist",

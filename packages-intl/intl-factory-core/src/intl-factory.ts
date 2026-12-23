@@ -2,19 +2,21 @@ import {
   createIntl,
   createIntlCache
 } from '@formatjs/intl';
+import {
+  IntlValues,
+  normalizeLocale,
+  escapeIntlValues
+} from '@kcuf/intl-helper';
 
 import {
   TIntlMessagesBase,
   TIntlMessagesMap,
-  TIntlValues,
   IIntlFn
 } from './types';
 import {
   DEFAULT_LOCALE
 } from './const';
 import {
-  normalizeLocale,
-  escapeValues,
   resolveMessages,
   durationFromMilliseconds
 } from './util';
@@ -30,9 +32,9 @@ export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TI
     messages: resolvedMessages
   }, createIntlCache()); // createIntlCache is optional but recommended for it prevents memory leak
   
-  const intl = ((key: keyof M, values?: TIntlValues, shouldEscapeValues?: boolean): string => intlCore.formatMessage({
+  const intl = ((key: keyof M, values?: IntlValues, shouldEscapeValues?: boolean): string => intlCore.formatMessage({
     id: key as string
-  }, values && shouldEscapeValues ? escapeValues(values) : values, {
+  }, values && shouldEscapeValues ? escapeIntlValues(values) : values, {
     ignoreTag: true
   })) as IIntlFn<M>;
   

@@ -4,7 +4,9 @@ import {
   expect
 } from 'vitest';
 
-import canonicalizeLocaleFallback from '../src/util/canonicalize-locale-fallback';
+import {
+  canonicalizeLocaleFallback
+} from '../src/util';
 
 describe('canonicalizeLocaleFallback(locale: string): string', () => {
   test('lowercases the language subtag', () => {
