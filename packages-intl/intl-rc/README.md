@@ -2,7 +2,7 @@
 
 一个轻量的 React 组件：将纯文本按需渲染为安全的 HTML 或带最小样式的多行结构（`p` / `ul` / `ol` / `hr`）。
 
-它是 [`@kcuf/intl-factory`](../intl-factory) 的底层渲染组件，也可以单独使用。
+它是 `@kcuf/intl-factory` 的底层渲染组件，也可以单独使用。
 
 ## Why
 
