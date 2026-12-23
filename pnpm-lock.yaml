@@ -78,8 +78,8 @@ importers:
         specifier: ^18.2.0
         version: 18.2.0
       taze:
-        specifier: ^21.3.0
-        version: 21.3.0
+        specifier: ^21.4.0
+        version: 21.4.0
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@26.6.12)(typescript@6.0.3)
@@ -109,8 +109,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -118,14 +118,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -136,8 +136,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -173,8 +173,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -182,14 +182,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -203,8 +203,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -231,8 +231,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -240,14 +240,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -258,8 +258,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -322,8 +322,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf-hook/use-fullscreen':
         specifier: workspace:^
         version: link:../../packages-hook/use-fullscreen
@@ -337,14 +337,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/debug':
         specifier: ^4.1.13
         version: 4.1.13
@@ -355,8 +355,8 @@ importers:
         specifier: ^19.3.4
         version: 19.3.4
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -364,8 +364,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -385,8 +385,8 @@ importers:
         specifier: workspace:^
         version: link:../canvas-marking
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
@@ -413,8 +413,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -422,14 +422,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/lodash':
         specifier: ^4.17.28
         version: 4.17.28
@@ -446,8 +446,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -483,20 +483,20 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/ts-config':
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -507,8 +507,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -538,20 +538,20 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/ts-config':
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -562,8 +562,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -682,8 +682,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -691,14 +691,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -709,8 +709,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -854,20 +854,20 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/ts-config':
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -881,8 +881,8 @@ importers:
         specifier: ^4.9.1
         version: 4.9.1(supports-color@8.1.1)
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -936,20 +936,20 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/ts-config':
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/lodash':
         specifier: ^4.17.28
         version: 4.17.28
@@ -969,8 +969,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1077,8 +1077,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf-ui/keyboard-mac':
         specifier: workspace:^
         version: link:../../packages-ui/keyboard-mac
@@ -1089,14 +1089,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -1128,8 +1128,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1171,8 +1171,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -1180,14 +1180,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/chroma-js':
         specifier: ^3.1.3
         version: 3.1.3
@@ -1237,8 +1237,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1277,8 +1277,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -1286,14 +1286,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/lodash':
         specifier: ^4.17.28
         version: 4.17.28
@@ -1307,8 +1307,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1458,8 +1458,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -1467,14 +1467,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -1488,8 +1488,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1685,8 +1685,8 @@ importers:
         specifier: workspace:^
         version: link:../use-controllable
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -1860,8 +1860,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -1869,14 +1869,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@testing-library/react':
         specifier: ^16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1902,8 +1902,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -1936,8 +1936,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -1945,14 +1945,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -1969,8 +1969,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2064,8 +2064,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -2073,14 +2073,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -2094,8 +2094,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2247,8 +2247,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -2256,14 +2256,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@testing-library/react':
         specifier: ^16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2289,8 +2289,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2412,8 +2412,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -2421,14 +2421,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@testing-library/react':
         specifier: ^16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2454,8 +2454,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2632,8 +2632,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -2644,14 +2644,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -2662,8 +2662,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2745,8 +2745,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -2754,14 +2754,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -2772,8 +2772,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2809,20 +2809,20 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/ts-config':
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -2833,8 +2833,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2943,8 +2943,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -2952,14 +2952,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -2982,8 +2982,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3009,8 +3009,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages-dom/sandbox-escape
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -3092,8 +3092,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -3101,14 +3101,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -3125,8 +3125,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3208,8 +3208,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -3217,14 +3217,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -3241,8 +3241,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3301,8 +3301,8 @@ importers:
         specifier: ^6.1.3
         version: 6.1.3
       '@codemirror/view':
-        specifier: ^6.44.3
-        version: 6.44.3
+        specifier: ^6.44.4
+        version: 6.44.4
       '@kcuf-hook/use-controllable':
         specifier: workspace:^
         version: link:../../packages-hook/use-controllable
@@ -3311,13 +3311,13 @@ importers:
         version: link:../../packages-hook/use-is-unmounted
       '@uiw/codemirror-theme-material':
         specifier: ^4.25.15
-        version: 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.3)
+        version: 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.4)
       codemirror-json5:
         specifier: ^1.0.3
         version: 1.0.3
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -3396,8 +3396,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -3405,14 +3405,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/lodash':
         specifier: ^4.17.28
         version: 4.17.28
@@ -3438,8 +3438,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3541,8 +3541,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages-util/ts-missing-helpers
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
       lodash:
         specifier: ^4.18.1
         version: 4.18.1
@@ -3602,8 +3602,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages-util/ts-missing-helpers
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -3673,8 +3673,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -3682,14 +3682,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -3706,8 +3706,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3749,8 +3749,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -3758,14 +3758,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -3782,8 +3782,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3825,8 +3825,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -3834,14 +3834,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -3858,8 +3858,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3944,8 +3944,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -3953,14 +3953,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -3977,8 +3977,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4075,8 +4075,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -4084,14 +4084,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -4108,8 +4108,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4206,8 +4206,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -4215,14 +4215,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -4239,8 +4239,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4263,8 +4263,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages-dom/mere-dom
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -4334,8 +4334,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -4343,14 +4343,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -4367,8 +4367,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4385,8 +4385,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages-hook/use-is-unmounted
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -4468,8 +4468,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -4477,14 +4477,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -4507,8 +4507,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4544,8 +4544,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -4553,14 +4553,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -4577,8 +4577,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4598,8 +4598,8 @@ importers:
         specifier: workspace:^
         version: link:../../packages-dom/mere-dom
       immer:
-        specifier: ^11.2.16
-        version: 11.2.16
+        specifier: ^11.2.26
+        version: 11.2.26
     devDependencies:
       '@babel/cli':
         specifier: ^7.29.7
@@ -4623,8 +4623,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -4632,14 +4632,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@testing-library/react':
         specifier: ^16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4659,8 +4659,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       styled-components:
         specifier: ^6.7.0
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4730,8 +4730,8 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/demo-rc':
         specifier: workspace:^
         version: link:../../packages-demo/demo-rc
@@ -4739,14 +4739,14 @@ importers:
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -4757,8 +4757,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -4785,20 +4785,20 @@ importers:
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.7(supports-color@8.1.1))(supports-color@8.1.1)
       '@chromatic-com/storybook':
-        specifier: ^5.6.1
-        version: 5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^5.6.2
+        version: 5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@kcuf/ts-config':
         specifier: workspace:^
         version: link:../../packages-config/ts-config
       '@storybook/addon-docs':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/addon-links':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))
       '@storybook/react-vite':
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -4809,8 +4809,8 @@ importers:
         specifier: ^6.1.6
         version: 6.1.6
       storybook:
-        specifier: ^11.0.7
-        version: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -5841,11 +5841,11 @@ packages:
   '@chevrotain/utils@13.2.0':
     resolution: {integrity: sha512-SzKYY68rseOrb9KILVzPsl6SjkQtdWw01SRGB5aCVI5kFcHltQsOYV3JB0Ffst72DgkvHCyDQ0NLwxtmCCf97Q==}
 
-  '@chromatic-com/storybook@5.6.1':
-    resolution: {integrity: sha512-5MspKOlhebkAqpPLdqGm9SdOeg0icyv96mVq8CtjpqCqKmVV5o+WTxidcSyXcgN6UKSxYqEF2V8fDy9mUu1F7A==}
+  '@chromatic-com/storybook@5.6.2':
+    resolution: {integrity: sha512-ACdfGCBxZlrwtK4MWNbpyLorpxlG/R7mDLUSZHwr64MHlkFSJQfgcpemoSiMEJg26kTexTJN+QkAIpIBwl6A8w==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
-      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
+      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0 || ^11.2.0-0 || ^11.5.0-0 || ^11.6.0-0
 
   '@clack/core@1.4.3':
     resolution: {integrity: sha512-/kr3UWNtdJfxZtPgDqUOmG2pvwlmcLGheex5yiZKdwbzZJxhV+HMNR9QNmyY5cGwTNV6LrR7Jtp+KjhUAP1qBQ==}
@@ -5903,8 +5903,8 @@ packages:
   '@codemirror/theme-one-dark@6.1.3':
     resolution: {integrity: sha512-NzBdIvEJmx6fjeremiGp3t/okrLPYT0d9orIc7AFun8oZcRk58aejkqhv6spnz4MLAevrKNPMQYXEWMg4s+sKA==}
 
-  '@codemirror/view@6.44.3':
-    resolution: {integrity: sha512-mPhbIjcKO7ZM87ewSWnpQzatJgteDP9MQ8SFUtn0rluXiCPPot18Cu1PNlcrg+Ckt0+1uO2L0/2HqTC0eboi+g==}
+  '@codemirror/view@6.44.4':
+    resolution: {integrity: sha512-maYm2JmzsFS2M48pVUJrWpUFb3DSt8NrmQXOhkov0poun+2ZWfVMm+46DhBmafTW1vK52pxXD7CMBZfhNMr8lA==}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -6923,8 +6923,8 @@ packages:
   '@hapi/topo@5.1.0':
     resolution: {integrity: sha512-foQZKJig7Ob0BMAYBfcJk8d77QtOe7Wo4ox7ff1lQYoNNAb6jwcY1ncdoy2e9wQZzvNy7ODZCYJkK8kzmcAnAg==}
 
-  '@henrygd/queue@1.2.0':
-    resolution: {integrity: sha512-jW/BLSTpcvExDhqJGxtIPgGr2O0IFF8XUNDwEbfCfhrXT8a4xztQ9Lv6U/vbYzYC0xVWn+3zv6YnLUh3bEFUKA==}
+  '@henrygd/queue@1.2.1':
+    resolution: {integrity: sha512-7cwj1aGKw/QROMIXBMZYLketKkFmeiEXyGu0EmnRkH4B8jPK/3nyubEAs3NbYpF3svT3qoJuKAR3JBp5mJAmQw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -7763,130 +7763,133 @@ packages:
   '@octokit/types@18.0.0':
     resolution: {integrity: sha512-l6bAF43PNxkJp6g+W4PjoUSSkxHomXw2nOum5CTftJz1NlV3vu93NImgOYtLf6CbBUb5j+fiuzW0PPQ5JTSvZA==}
 
-  '@oxc-parser/binding-android-arm-eabi@0.155.0':
-    resolution: {integrity: sha512-A6xv7hDtnTm+xlZ7utn6rRQpRMJHRhVr3gjRGqlx0RUX84mNk0pAsy6YN/wWhuOTkaZhRrrzaLxf0NfbH77j2w==}
+  '@oxc-parser/binding-android-arm-eabi@0.159.0':
+    resolution: {integrity: sha512-9/yHxYVeyVzS3CEilO17axbtudUEmySuCL5x4nRz63nld21u4sdxXNhAOLeLCw/c8puAu9RmMb1+FWpq6jJYeQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [android]
 
-  '@oxc-parser/binding-android-arm64@0.155.0':
-    resolution: {integrity: sha512-T1wWwH9/JI5g7Z4kEQwDOwhToxdDhRyOTklH+uuNpJ16m3MZFmGl+l2rKc0NHQdbVRG2LTOBsNjpW3h1BWytPA==}
+  '@oxc-parser/binding-android-arm64@0.159.0':
+    resolution: {integrity: sha512-w9/NlA/feGMweV8DD1yzNwRAgusdGawCxqK+p3bVhDhXDeg8ahIeJxK/iVTOSA8s4dcnRS8hZYumznAFiKMf5Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [android]
 
-  '@oxc-parser/binding-darwin-arm64@0.155.0':
-    resolution: {integrity: sha512-ZoRB3qJxJ8DWA41jHja+YeB0lLfjBy4T+Kr15vnN1k65X3zbJt3rPZftEwN4Ju4tmA4K/T9dWWD7Z8ewQLnrVA==}
+  '@oxc-parser/binding-darwin-arm64@0.159.0':
+    resolution: {integrity: sha512-ybQsbjJR9K/vpmUFfpp8mz7gUPVUZRgI4Oci+g0QwKZAh0m5fSzayXvGrrBIIEQwYPa+Q83kvFUluc0RlNZxTg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@oxc-parser/binding-darwin-x64@0.155.0':
-    resolution: {integrity: sha512-vxtL86BtM+IgrpejA86nbTk5j0HKTIMeuaJ1fQciw6p9RfavPtIPjI7gN34owap0yG9txXBaAWpGdxokNwdqIw==}
+  '@oxc-parser/binding-darwin-x64@0.159.0':
+    resolution: {integrity: sha512-J2wQ6NVZGRgnIaw1CHotZPwIqFtLb3Bm/rh5Bsa45/kaeRqYN21IiaSY0CM7HPd49tt5lWkLEgLzWF1RcGY/nw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
 
-  '@oxc-parser/binding-freebsd-x64@0.155.0':
-    resolution: {integrity: sha512-tN6Ru5e0UVnWaIuiH8jEwnvxuxg7FvhWwSd3oe5oDhOD4ObsSr9/N6WfHLjilUWlPPj65ptwrSDH0Y7lzwTzmw==}
+  '@oxc-parser/binding-freebsd-x64@0.159.0':
+    resolution: {integrity: sha512-2m2Ei566aZdgHw1lpdEsYFJyvfTfMfYqZa7FqYSdLAsatNI4uj1G7dt9TuRKzSC8sd870MvIK2j/jBqHwYRo+g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [freebsd]
 
-  '@oxc-parser/binding-linux-arm-gnueabihf@0.155.0':
-    resolution: {integrity: sha512-h4ozA5n6L6lwolsz9iwunEhKWnIVbmFRots5QxEix0H6nJ5ICpuDa7PuShuhfpIDFe3+Qvyscioyiv+9g+4Syg==}
+  '@oxc-parser/binding-linux-arm-gnueabihf@0.159.0':
+    resolution: {integrity: sha512-E2MRPHA/CKm81FU6wOoFbuGt7AoEdQYOjTiUgpNp5UgSFTX8Na5iR986TiG4GXxMaxHiXBMqRF2UXSqrVmUzrQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@oxc-parser/binding-linux-arm-musleabihf@0.155.0':
-    resolution: {integrity: sha512-058/+LardpfuUlsKIvBGk/CYoakEVcMgqYx8GgyUZeOxFWTojYLlCc1Gb60/y21v3esDhHidgiY/Zbq9LpBhaQ==}
+  '@oxc-parser/binding-linux-arm-musleabihf@0.159.0':
+    resolution: {integrity: sha512-BMJjs3iDvWef8t/FoBdhF7RpyNTk5Zm/6BveT+6JNsl2FK6jy4zG71T8rfJbYEyP9TRJ7jnm8Glb0O6VeJXIrA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@oxc-parser/binding-linux-arm64-gnu@0.155.0':
-    resolution: {integrity: sha512-nrOt2Y3xIAzu+lSPzH0864ieO+iCCXgoo9qFlGANE8Xh0cQ+RP8Wstfp+/wXN2YCyb98cAGzX0VruKYw7it/jw==}
+  '@oxc-parser/binding-linux-arm64-gnu@0.159.0':
+    resolution: {integrity: sha512-O+kPugGeoMKraX3ItOs0U0d6DvWVcgVf9jA6YaGmEnngJIBdcIU/DFmNlLJwRD+ZuiDl+nAM+C6JZ+cOXGN9wA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-arm64-musl@0.155.0':
-    resolution: {integrity: sha512-KYAayyN5hQbJPtGKtRxlyc8XYmyntOplyXSQzTDrmbz7l/GCrzQbSswvyJFBTH1LGtsZrbXOAfN52i/Kz6kLKg==}
+  '@oxc-parser/binding-linux-arm64-musl@0.159.0':
+    resolution: {integrity: sha512-7rRQZZZjdr49S7Y550sM2KWTQtLyhz74+l6A8dUgHq0rxqJWt1GHJnZPIVSc5G6dwtPcx39ZUYf8CXmaxIQu3g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-linux-ppc64-gnu@0.155.0':
-    resolution: {integrity: sha512-CSuSY5hfjtsBnHXydOj8jiNfS1qHbdPZuPz1YL1cSgK7VmNYP+QlZIbG0BBYYBgX/vYEgZwbG9mBdW4YairZ5w==}
+  '@oxc-parser/binding-linux-ppc64-gnu@0.159.0':
+    resolution: {integrity: sha512-5PXsuw1HeAPrGHFkoAuWtqKh6spW7s5u/OKORhlr2KMqrROAj3azYg0MfsjWbcSr5VBqnS2sp7aNz88MoEhSQw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-riscv64-gnu@0.155.0':
-    resolution: {integrity: sha512-7KCfOQm+Nz2N8trAXbQkal4TQ5756WVEmhm35y816YHvyFnEfVsICsiV5k0pEszNf/fRm4cm2i6i18SJ6/iCWg==}
+  '@oxc-parser/binding-linux-riscv64-gnu@0.159.0':
+    resolution: {integrity: sha512-dd8F9Fv+gYN4S2O53vn+JtMrjZLyiwzdzH6u8iC2zrloDtRBLgJRXWWAZ03gCIoEtAmynoIDCl3HvSZD0sSp6Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-riscv64-musl@0.155.0':
-    resolution: {integrity: sha512-JSlhgoK+/g1TGJI5NuADx2+6syhxnQNLCWLXyO5QLFyetomcr/vIxSdiNlmyAv963YXUzCuwAwRG6npZ5xyJ1A==}
+  '@oxc-parser/binding-linux-riscv64-musl@0.159.0':
+    resolution: {integrity: sha512-JHie9br++hDW7Y5z7Z3HgyUp+ToYzZLQ6r0XY1fdIAoKBDuknKdZh7uR1yxMflv3NzIRwCZk6j0vKiSAYnIuOA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-linux-s390x-gnu@0.155.0':
-    resolution: {integrity: sha512-WFIX+dPokWp64mi434Md3U3lJaTwNxAphvGjpltoyQjGUsdXavOIRrnp9dOS34Hd75HOAwDxAI+YwWOwqmJbtg==}
+  '@oxc-parser/binding-linux-s390x-gnu@0.159.0':
+    resolution: {integrity: sha512-BMvYKECH7wCb70/2xHF8R94jjIX8zG4n58fLkN9wdjTI079x7FOGPd+Gp5dfQ8ouv2pZJZ5p9wA1Kbm0BYMVYw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-x64-gnu@0.155.0':
-    resolution: {integrity: sha512-g6xSDC/JpbnVOz5uafMGyK3txBVRFMQTx8opv/yHXGxqV3ZMVl3bf7W8XrSnF68dmy3gM4dgReNryuE53+WkeQ==}
+  '@oxc-parser/binding-linux-x64-gnu@0.159.0':
+    resolution: {integrity: sha512-dH2vcVJi2sqSd2S51WB/LXyoJKho+TL7UoCDOuMZ+0mggFF9Gf4fjspo89hZnT/KrINBJg3UsGlfogHGHUmQNA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@oxc-parser/binding-linux-x64-musl@0.155.0':
-    resolution: {integrity: sha512-6/4xlxKlZJWrQ0uwDFPc0H9+xLu7068CKhX3vIDW3SbvP/lVgnVuT5v6dyugeWskWpuxqF/WJ4WKwhxjU3pG2w==}
+  '@oxc-parser/binding-linux-x64-musl@0.159.0':
+    resolution: {integrity: sha512-QTuiVVnxBfelO1dokkRh5scfEkodbvpeiXfgnb7N3196/FIiCwVt44UXwnuU3RI2QjdeLQgr7CfN0SJ0UdvfGg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@oxc-parser/binding-openharmony-arm64@0.155.0':
-    resolution: {integrity: sha512-tltklL0J0XjDxIRTBXWOBhvc2mitcmES45pIxhwDWfxRyqz7Vkeu0NekTZEIxGE4f/lXgq3vZcjjffteQOVorg==}
+  '@oxc-parser/binding-openharmony-arm64@0.159.0':
+    resolution: {integrity: sha512-lropr2CN3zGJ46uEY0AXviiXip6jRo3p7Hr6AqGFZx34EU9j58kWFHM3boqjjbrQkiPRBH/ZsTHolAf6ZehYmw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
 
-  '@oxc-parser/binding-win32-arm64-msvc@0.155.0':
-    resolution: {integrity: sha512-alAb9TzjatUEsOeoncAziUnfdTDxfyswhalFZ9sC6plUgATIUx2NIZ0+bMn6aJ28AduS1OpG/OAisr/YISn4Ig==}
+  '@oxc-parser/binding-win32-arm64-msvc@0.159.0':
+    resolution: {integrity: sha512-8Mpnrt5JMCz4YJZsliH2L4LivJ1Go8Z9VEFbjqIHmp7yUO9XMwqqvcetl+uqcBbj9+vTXDLw8GPWhiVLv670fA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
 
-  '@oxc-parser/binding-win32-ia32-msvc@0.155.0':
-    resolution: {integrity: sha512-yc5cbSfcGmRv/KpxDFuyk8adEBaWd/9HilWvBbQ4bFbus1V2PUh2mGB2Cfq9rqZTqLeiMT8x0skV+LKp9hOMgQ==}
+  '@oxc-parser/binding-win32-ia32-msvc@0.159.0':
+    resolution: {integrity: sha512-Rzwjdp1yCMXmBvf3/L6wMg2JnkRF7lLacSHvq7NwKMYD6gNwsdwnQrotnY3CCDyng7C2b0GKA9TtrN321LoU4w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ia32]
     os: [win32]
 
-  '@oxc-parser/binding-win32-x64-msvc@0.155.0':
-    resolution: {integrity: sha512-8heq6jGq+rfpTDRDjoQiBHw0maQZf3IXkS99pdHQZPoTL5kyF5qyPS0RidUlSdnWDIqxXb5nux7GBD9cT+imUw==}
+  '@oxc-parser/binding-win32-x64-msvc@0.159.0':
+    resolution: {integrity: sha512-cZIw4RN4DvSdFONNCbR3PR7vvfviFnlbU6pflZFXH9ll/fuaPkgcXrQq3DLISmDnZ3E3Vly9zHmIdJgjsD+W0w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
 
   '@oxc-project/types@0.155.0':
     resolution: {integrity: sha512-SeE8JPwW1xs1tHeNycjUtUBdhorRa8o4jlvjwk49R7/Z291i+4DQa7JJIgOm/TaYQZx+QrPQbVJ/9c8dMIZN8Q==}
+
+  '@oxc-project/types@0.159.0':
+    resolution: {integrity: sha512-QWjWhxheluOJ82kDHNyps00UvRpQCtI34B5A/SzpgQycUD/79FuvT4I0aQIfE/bdPwKmX4QPftnywFBH6FxJhQ==}
 
   '@oxc-resolver/binding-android-arm-eabi@11.21.2':
     resolution: {integrity: sha512-xQoCRv+gKax9KTdwdaQNnAFOai8neay7g3jExDIORzhbrejwGSJaZNTdOJHR5ziLg2joMxOCMOFMo4zuxza2uQ==}
@@ -8335,31 +8338,31 @@ packages:
   '@slorber/remark-comment@1.0.0':
     resolution: {integrity: sha512-RCE24n7jsOj1M0UPvIQCHTe7fI0sFL4S2nwKVWwHyVr/wI/H8GosgsJGyhnsZoGFnD/P2hLf1mSbrrgSLN93NA==}
 
-  '@storybook/addon-docs@11.0.7':
-    resolution: {integrity: sha512-r+6/ww+RZRhfbQbT1BOxA8w4yLlvtqleNyNF65g3Yi7/Ih9vOoxcQmwj2Yy5ZEPVH5mNlTzxUDJKiRFQCbQD3w==}
+  '@storybook/addon-docs@11.1.0':
+    resolution: {integrity: sha512-JAJOv800HYBJRjWVu+/RfGMFcypWn2uK4LBWMb03c51f1Q1/rvHJN4/zZeyJ18IuEJY3qHnvOmO3r8rOEkkyiA==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
-      storybook: ^11.0.7
+      storybook: ^11.1.0
     peerDependenciesMeta:
       '@types/react':
         optional: true
 
-  '@storybook/addon-links@11.0.7':
-    resolution: {integrity: sha512-pWZkuh0lup44sYuMKBZ/HwvtqgRJJG8kmbDqfDztxoWmYrqQun7swaOjR0d0ECD1xlgR7p1iHefmWEb+Hw44Fw==}
+  '@storybook/addon-links@11.1.0':
+    resolution: {integrity: sha512-VmNRyTIe9LUTiFShSzntzihBPr7AIAe7AsRBY7yrqO/r4/XWYj0tgvZwqa2c6ypKPqjpq+UxcYNlaw05S9aBXQ==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
-      storybook: ^11.0.7
+      storybook: ^11.1.0
     peerDependenciesMeta:
       '@types/react':
         optional: true
       react:
         optional: true
 
-  '@storybook/builder-vite@11.0.7':
-    resolution: {integrity: sha512-rmVtr4oQTgL3M8JQBMPmyMR8ya9QdnHG52nhSHuXFT8lK+FpYwflkdgshoUPXm5JfGomsgX+UeOVaACQ0TzvHg==}
+  '@storybook/builder-vite@11.1.0':
+    resolution: {integrity: sha512-uOc9uAMGIs6B6l5Lq9EKE5VaLHIG5hqoTXthwhChS3u/xqvNKBgNm1Vl+tJh5azPEGKYfHPJ9mBOElHY6WIgGw==}
     peerDependencies:
-      storybook: ^11.0.7
+      storybook: ^11.1.0
       vite: ^6.3.0 || ^7.0.0 || ^8.0.0
 
   '@storybook/global@5.0.0':
@@ -8370,15 +8373,15 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@storybook/react-vite@11.0.7':
-    resolution: {integrity: sha512-PRQPSV8ecc/Scfbpg+uKaCUZ2HnlQYOpaSMV6mTTlm/g3GKrR8XANU26/qg9DcEbYRMvjkR2sDdmgJp26c03rg==}
+  '@storybook/react-vite@11.1.0':
+    resolution: {integrity: sha512-VesvjPGjE9jfra5YvQpImXSZ4f2Eje2sBntLZ/w3l0l0lpVq5VnYDoWpK0wv7ydyrtgiZm7RAyiweBt4idBgtQ==}
     peerDependencies:
       '@joshwooding/vite-plugin-react-docgen-typescript': ^0.7.0
       react: ^18.0.0 || ^19.0.0
       react-docgen: ^8.0.2
       react-docgen-typescript: ^2.2.2
       react-dom: ^18.0.0 || ^19.0.0
-      storybook: ^11.0.7
+      storybook: ^11.1.0
       typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
       vite: ^6.3.0 || ^7.0.0 || ^8.0.0
     peerDependenciesMeta:
@@ -8389,8 +8392,8 @@ packages:
       react-docgen-typescript:
         optional: true
 
-  '@storybook/react@11.0.7':
-    resolution: {integrity: sha512-h8P0vFIbYPB2DcUBRLh50GW4iSZjU5cKCXpPpDwUf32YIozWyAzS7och3uyKYWxQaKY7qtbqUupo5V12FbYbbA==}
+  '@storybook/react@11.1.0':
+    resolution: {integrity: sha512-ygLSCHiYKtp3YKfyKvA9ogW4K0iT6Mcv0BzbwZO7sASHAofcMiYtRxd9GPMdzybXd+z7Lj3ZEe6Du5QBJ7QQtA==}
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
       '@types/react-dom': ^18.0.0 || ^19.0.0
@@ -8398,7 +8401,7 @@ packages:
       react-docgen: ^8.0.2
       react-docgen-typescript: ^2.2.2
       react-dom: ^18.0.0 || ^19.0.0
-      storybook: ^11.0.7
+      storybook: ^11.1.0
       typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
     peerDependenciesMeta:
       '@types/react':
@@ -9616,8 +9619,8 @@ packages:
     resolution: {integrity: sha512-U1Z/ob71V/bXfVABvNr/Kumf5VyeQRBEm6Txb0PQ6S7V5GpBM3w4Cbqz/xPDicR5tN0uvDifng8C+5qECeGwyQ==}
     engines: {node: '>=6.0.0'}
 
-  cac@7.1.0:
-    resolution: {integrity: sha512-LMDU/U2yA4IPIY8KT0NsNPWEYZvAMkbgyspxJ6btJaYV+WMDOHAZCmB0lsTObiHaRS1V/ztKAl7+TSkTqXyeoA==}
+  cac@7.1.1:
+    resolution: {integrity: sha512-8zc+h51HxpodKsA7L4PpBNd+9qlrfuUcyUDE5a793BJfN4NZgwk7v9NmrY3ptZ+Sk0+ToigxSzkb47AsEgyizw==}
     engines: {node: '>=20.19.0'}
 
   cacache@21.0.1:
@@ -10541,9 +10544,6 @@ packages:
   dequal@2.0.3:
     resolution: {integrity: sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==}
     engines: {node: '>=6'}
-
-  destr@2.0.5:
-    resolution: {integrity: sha512-ugFTXCtDZunbzasqBxrK93Ik/DRYsO6S/fedkWEMKqt04xZ4csmnmwGDBAb07QWNaGMAmnTIemsYZCksjATwsA==}
 
   destroy@1.2.0:
     resolution: {integrity: sha512-2sJGJTaXIIaR1w4iJSNoN0hnMY7Gpc/n8D4qSCJw8QqFWXf7cuAgnEHxBpweaVcPevC2l3KpjYCx3NypQQgaJg==}
@@ -11667,8 +11667,8 @@ packages:
   immediate@3.3.0:
     resolution: {integrity: sha512-HR7EVodfFUdQCTIeySw+WDRFJlPcLOJbXfwwZ7Oom6tjsvZ3bOkCDJHehQC3nxJrv7+f9XecwazynjU8e4Vw3Q==}
 
-  immer@11.2.16:
-    resolution: {integrity: sha512-6bHcAbK1Wi2iAzaFWu7BYJc0h8GZPRjl30oMsdsWMJEdgi/2T3FdNz+q2I+yXRvz6JXG9a1eTCMkdLUYXimp+w==}
+  immer@11.2.26:
+    resolution: {integrity: sha512-NHZ1azJ8XTJY0eShnZuSFlvWY+jwtmpx1J69sXHssT9Fl9teTT1en/Majtd/2Ya6JlQwdlwBgKXECybMjgPdqw==}
 
   immutable@5.1.9:
     resolution: {integrity: sha512-m8nVez3rwrgmWxtLMt1ZYXB2Lv7OKYn/disyxAlSDYAlKSlFoPPfIAmAM/M5xqL4m4C/wAPw7S2/CNaUii1Hxg==}
@@ -12917,9 +12917,6 @@ packages:
     resolution: {integrity: sha512-Z3lTE9pLaJF47NyMhd4ww1yFTAP8YhYI8SleJiHzM46Fgpm5cnNzSl9XfzFNqbaz+VlJrIj3fXQ4DeN1Rjm6cw==}
     engines: {node: '>=18'}
 
-  node-fetch-native@1.6.7:
-    resolution: {integrity: sha512-g9yhqoedzIUm0nTnTqAQvueMPVOuIY16bqgAJJC8XOOubYFNwz6IER9qs0Gq2Xd0+CecCKFjtdDTMA4u4xG06Q==}
-
   node-gyp@13.1.0:
     resolution: {integrity: sha512-FpNzOLFACKG0oRBYbZ5WOeWD1EqRTIWX90MaRIWTO18lVYPx8fqIjrdS3pihjnCkSmgop6zVGkSqg1vXZLksuw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
@@ -13050,9 +13047,6 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  ofetch@1.5.1:
-    resolution: {integrity: sha512-2W4oUZlVaqAPAil6FUg/difl6YhqhUR7x2eZY4bQCko22UXg3hptq9KLQdqFClV+Wu85UX7hNtdGTngi/1BxcA==}
-
   on-finished@2.4.1:
     resolution: {integrity: sha512-oVlzkg3ENAhCk2zdv7IJwd/QUD4z2RxRwpkcGY8psCVcCYZNq4wYnVWALHM+brtuJjePWiYF/ClmuDr8Ch5+kg==}
     engines: {node: '>= 0.8'}
@@ -13100,8 +13094,8 @@ packages:
     resolution: {integrity: sha512-B5JU3cabzk8c67mRRd3ECmROafjYMXbuzlwtqdM8IbS8ktlTix8aFGb2bAGKrSRIlnfKwovGUUr72JUPyOb6kQ==}
     engines: {node: '>=0.10.0'}
 
-  oxc-parser@0.155.0:
-    resolution: {integrity: sha512-C/ReSf1JUFukK/zvk6jhcNibSssvas5+ktIzK7fbKVd3CedWe59C3QwHEOrEZj/4Rt9+xg0Jeis/Jv1F/KM1mw==}
+  oxc-parser@0.159.0:
+    resolution: {integrity: sha512-Z1OaHU1EeTtobDHlYOAijfCTZr13PpWs/ZvwbJHaz5zOHfV6fLSmYZwB6klE8cggz51syi8HmLikHju0orJr4g==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   oxc-resolver@11.21.2:
@@ -13177,6 +13171,9 @@ packages:
   package-json@8.1.1:
     resolution: {integrity: sha512-cbH9IAIJHNj9uXi196JVsRlt7cHKak6u/e6AkL/bkRelZ7rlL3X1YKxsZwa36xipOEKAsdtmaG6aAJoM1fx2zA==}
     engines: {node: '>=14.16'}
+
+  package-manager-detector@1.10.0:
+    resolution: {integrity: sha512-FlC7wr4YYRfVyk1E3u3qwi7Vh6qVvPowYkHQSDEoSKCN0o0F7w0TzNfJSBb/1rwEQbU3c96Exx/2vMYiCIx+wQ==}
 
   package-manager-detector@1.9.0:
     resolution: {integrity: sha512-zAMfbta9nPA8AKkA4WdmNAT8R8s6Dk0/xwPsqNnRidMFcLo1YkLuPDTgs2f64XdzS8vbLNnoJ+uUIkgbz7oRHA==}
@@ -14621,8 +14618,8 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  storybook@11.0.7:
-    resolution: {integrity: sha512-3oejecD4iSB2OZEU60J9rETtvFzcUV0B9KunnAqbBDLd8sQLvESdJXNfJzqUNiFVVrpp9UhQ6Qvbj6UVTjXWIg==}
+  storybook@11.1.0:
+    resolution: {integrity: sha512-uQBtP89iLSgt19M29nQKYcBltWRjmmqIlxB0MwV4hoiqscyMNBoamHQl9Fp0CkGURIc0Vg8KEb7S8qkCOtBrlg==}
     hasBin: true
     peerDependencies:
       '@types/react': ^18.0.0 || ^19.0.0
@@ -14911,8 +14908,8 @@ packages:
     resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
     engines: {node: '>=18'}
 
-  taze@21.3.0:
-    resolution: {integrity: sha512-9l1x5+weSLJvxO0ImL8hIukVbmNSotTS0Fe47J8TRucL+3htVIzh53YRMqQldsqYXHsBH90bca3LoXN1cLV6Ng==}
+  taze@21.4.0:
+    resolution: {integrity: sha512-OdVYggI3FmdNMJF3kJ/Df6eRimGLyyS4NCeg5NTtJIFqGJ4AEZ5+0w+PhQ5ETpCkb4W6fgUtuBlkn+RPfhNV1w==}
     hasBin: true
 
   terser-webpack-plugin@5.6.1:
@@ -14998,6 +14995,10 @@ packages:
 
   tinyexec@1.4.0:
     resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
+    engines: {node: '>=18'}
+
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -15207,9 +15208,6 @@ packages:
 
   uc.micro@3.0.0:
     resolution: {integrity: sha512-U3PppEkleoTnIfi8BozMx3yju3qc/L6SwqWo2Sw+54PX+PX0q9I+r1Um5HCmqD7n9VDX5/v3vQH/AjA6deDdtw==}
-
-  ufo@1.6.4:
-    resolution: {integrity: sha512-JFNbkD1Svwe0KvGi8GOeLcP4kAWQ609twvCdcHxq1oSL8svv39ZuSvajcD8B+5D0eL4+s1Is2D/O6KN3qcTeRA==}
 
   uglify-js@3.19.3:
     resolution: {integrity: sha512-v3Xu+yuwBXisp6QYTcH4UbH+xYJXqnq2m/LtQVWKWzYc1iehYnLixoQDN9FH6/j9/oybfd6W9Ghwkl8+UMKTKQ==}
@@ -15964,8 +15962,8 @@ snapshots:
   '@antfu/ni@30.6.0':
     dependencies:
       fzf: 0.5.2
-      package-manager-detector: 1.9.0
-      tinyexec: 1.3.1
+      package-manager-detector: 1.10.0
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
 
   '@babel/cli@7.29.7(@babel/core@7.29.7(supports-color@8.1.1))':
@@ -16771,12 +16769,12 @@ snapshots:
 
   '@chevrotain/utils@13.2.0': {}
 
-  '@chromatic-com/storybook@5.6.1(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))':
+  '@chromatic-com/storybook@5.6.2(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))':
     dependencies:
       '@neoconfetti/react': 1.0.0
       chromatic: 18.13.2
       jsonfile: 6.2.1
-      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       strip-ansi: 7.2.0
     transitivePeerDependencies:
       - '@chromatic-com/cypress'
@@ -16799,14 +16797,14 @@ snapshots:
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/common': 1.5.3
 
   '@codemirror/commands@6.11.2':
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/common': 1.5.3
 
   '@codemirror/lang-css@6.3.1':
@@ -16824,7 +16822,7 @@ snapshots:
       '@codemirror/lang-javascript': 6.2.5
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/common': 1.5.3
       '@lezer/css': 1.3.9
       '@lezer/html': 1.3.13
@@ -16835,7 +16833,7 @@ snapshots:
       '@codemirror/language': 6.13.1
       '@codemirror/lint': 6.9.8
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/common': 1.5.3
       '@lezer/javascript': 1.5.6
 
@@ -16858,7 +16856,7 @@ snapshots:
       '@codemirror/lang-html': 6.4.12
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/common': 1.5.3
       '@lezer/markdown': 1.8.1
 
@@ -16882,7 +16880,7 @@ snapshots:
     dependencies:
       '@codemirror/state': 6.7.6
       '@codemirror/streamparser': 6.0.0
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/common': 1.5.3
       '@lezer/highlight': 1.2.5
       '@lezer/lr': 1.4.11
@@ -16891,13 +16889,13 @@ snapshots:
   '@codemirror/lint@6.9.8':
     dependencies:
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       crelt: 1.0.7
 
   '@codemirror/search@6.7.3':
     dependencies:
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       crelt: 1.0.7
 
   '@codemirror/state@6.7.6':
@@ -16910,10 +16908,10 @@ snapshots:
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/highlight': 1.2.5
 
-  '@codemirror/view@6.44.3':
+  '@codemirror/view@6.44.4':
     dependencies:
       '@codemirror/state': 6.7.6
       crelt: 1.0.7
@@ -18790,7 +18788,7 @@ snapshots:
     dependencies:
       '@hapi/hoek': 9.3.0
 
-  '@henrygd/queue@1.2.0': {}
+  '@henrygd/queue@1.2.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -19672,64 +19670,66 @@ snapshots:
     dependencies:
       '@octokit/openapi-types': 29.0.1
 
-  '@oxc-parser/binding-android-arm-eabi@0.155.0':
+  '@oxc-parser/binding-android-arm-eabi@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-android-arm64@0.155.0':
+  '@oxc-parser/binding-android-arm64@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-darwin-arm64@0.155.0':
+  '@oxc-parser/binding-darwin-arm64@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-darwin-x64@0.155.0':
+  '@oxc-parser/binding-darwin-x64@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-freebsd-x64@0.155.0':
+  '@oxc-parser/binding-freebsd-x64@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm-gnueabihf@0.155.0':
+  '@oxc-parser/binding-linux-arm-gnueabihf@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm-musleabihf@0.155.0':
+  '@oxc-parser/binding-linux-arm-musleabihf@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm64-gnu@0.155.0':
+  '@oxc-parser/binding-linux-arm64-gnu@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-arm64-musl@0.155.0':
+  '@oxc-parser/binding-linux-arm64-musl@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-ppc64-gnu@0.155.0':
+  '@oxc-parser/binding-linux-ppc64-gnu@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-riscv64-gnu@0.155.0':
+  '@oxc-parser/binding-linux-riscv64-gnu@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-riscv64-musl@0.155.0':
+  '@oxc-parser/binding-linux-riscv64-musl@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-s390x-gnu@0.155.0':
+  '@oxc-parser/binding-linux-s390x-gnu@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-x64-gnu@0.155.0':
+  '@oxc-parser/binding-linux-x64-gnu@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-linux-x64-musl@0.155.0':
+  '@oxc-parser/binding-linux-x64-musl@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-openharmony-arm64@0.155.0':
+  '@oxc-parser/binding-openharmony-arm64@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-win32-arm64-msvc@0.155.0':
+  '@oxc-parser/binding-win32-arm64-msvc@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-win32-ia32-msvc@0.155.0':
+  '@oxc-parser/binding-win32-ia32-msvc@0.159.0':
     optional: true
 
-  '@oxc-parser/binding-win32-x64-msvc@0.155.0':
+  '@oxc-parser/binding-win32-x64-msvc@0.159.0':
     optional: true
 
   '@oxc-project/types@0.155.0': {}
+
+  '@oxc-project/types@0.159.0': {}
 
   '@oxc-resolver/binding-android-arm-eabi@11.21.2':
     optional: true
@@ -20122,27 +20122,27 @@ snapshots:
       micromark-util-character: 1.2.0
       micromark-util-symbol: 1.1.0
 
-  '@storybook/addon-docs@11.0.7(@types/react@19.3.4)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))':
+  '@storybook/addon-docs@11.1.0(@types/react@19.3.4)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))':
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.3.4)(react@19.3.1)
       '@storybook/icons': 2.2.0(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       unplugin: 2.3.11
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@storybook/addon-links@11.0.7(@types/react@19.3.4)(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))':
+  '@storybook/addon-links@11.1.0(@types/react@19.3.4)(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))':
     dependencies:
-      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.1.0(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
       '@types/react': 19.3.4
       react: 19.3.1
 
-  '@storybook/builder-vite@11.0.7(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))':
+  '@storybook/builder-vite@11.1.0(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       vite: 8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1)
 
   '@storybook/global@5.0.0': {}
@@ -20151,13 +20151,13 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@storybook/react-vite@11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))':
+  '@storybook/react-vite@11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@storybook/builder-vite': 11.0.7(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
-      '@storybook/react': 11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)
+      '@storybook/builder-vite': 11.1.0(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(vite@8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1))
+      '@storybook/react': 11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript: 6.0.3
       vite: 8.3.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(terser@5.51.2)(yaml@2.9.1)
     optionalDependencies:
@@ -20167,11 +20167,11 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@storybook/react@11.0.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.7(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)':
+  '@storybook/react@11.1.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.5(supports-color@8.1.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.1.0(@types/react@19.3.4)(react@19.3.1))(typescript@6.0.3)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 11.0.7(@types/react@19.3.4)(react@19.3.1)
+      storybook: 11.1.0(@types/react@19.3.4)(react@19.3.1)
       typescript: 6.0.3
     optionalDependencies:
       '@types/react': 19.3.4
@@ -20903,21 +20903,21 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       eslint-visitor-keys: 5.0.1
 
-  '@uiw/codemirror-theme-material@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.3)':
+  '@uiw/codemirror-theme-material@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.4)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@lezer/highlight': 1.2.5
-      '@uiw/codemirror-themes': 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.3)
+      '@uiw/codemirror-themes': 4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.4)
     transitivePeerDependencies:
       - '@codemirror/language'
       - '@codemirror/state'
       - '@codemirror/view'
 
-  '@uiw/codemirror-themes@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.3)':
+  '@uiw/codemirror-themes@4.25.15(@codemirror/language@6.13.1)(@codemirror/state@6.7.6)(@codemirror/view@6.44.4)':
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
 
   '@ungap/structured-clone@1.4.0': {}
 
@@ -21514,7 +21514,7 @@ snapshots:
 
   bytestreamjs@2.0.1: {}
 
-  cac@7.1.0: {}
+  cac@7.1.1: {}
 
   cacache@21.0.1:
     dependencies:
@@ -21744,7 +21744,7 @@ snapshots:
     dependencies:
       '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.44.3
+      '@codemirror/view': 6.44.4
       '@lezer/common': 1.5.3
       '@lezer/highlight': 1.2.5
       json5: 2.2.3
@@ -22478,8 +22478,6 @@ snapshots:
   deps-regex@0.2.0: {}
 
   dequal@2.0.3: {}
-
-  destr@2.0.5: {}
 
   destroy@1.2.0: {}
 
@@ -23876,7 +23874,7 @@ snapshots:
 
   immediate@3.3.0: {}
 
-  immer@11.2.16: {}
+  immer@11.2.26: {}
 
   immutable@5.1.9: {}
 
@@ -25426,8 +25424,6 @@ snapshots:
       emojilib: 2.4.0
       skin-tone: 2.0.0
 
-  node-fetch-native@1.6.7: {}
-
   node-gyp@13.1.0:
     dependencies:
       env-paths: 2.2.1
@@ -25687,12 +25683,6 @@ snapshots:
 
   obug@3.0.0: {}
 
-  ofetch@1.5.1:
-    dependencies:
-      destr: 2.0.5
-      node-fetch-native: 1.6.7
-      ufo: 1.6.4
-
   on-finished@2.4.1:
     dependencies:
       ee-first: 1.1.1
@@ -25756,29 +25746,29 @@ snapshots:
 
   os-homedir@1.0.2: {}
 
-  oxc-parser@0.155.0:
+  oxc-parser@0.159.0:
     dependencies:
-      '@oxc-project/types': 0.155.0
+      '@oxc-project/types': 0.159.0
     optionalDependencies:
-      '@oxc-parser/binding-android-arm-eabi': 0.155.0
-      '@oxc-parser/binding-android-arm64': 0.155.0
-      '@oxc-parser/binding-darwin-arm64': 0.155.0
-      '@oxc-parser/binding-darwin-x64': 0.155.0
-      '@oxc-parser/binding-freebsd-x64': 0.155.0
-      '@oxc-parser/binding-linux-arm-gnueabihf': 0.155.0
-      '@oxc-parser/binding-linux-arm-musleabihf': 0.155.0
-      '@oxc-parser/binding-linux-arm64-gnu': 0.155.0
-      '@oxc-parser/binding-linux-arm64-musl': 0.155.0
-      '@oxc-parser/binding-linux-ppc64-gnu': 0.155.0
-      '@oxc-parser/binding-linux-riscv64-gnu': 0.155.0
-      '@oxc-parser/binding-linux-riscv64-musl': 0.155.0
-      '@oxc-parser/binding-linux-s390x-gnu': 0.155.0
-      '@oxc-parser/binding-linux-x64-gnu': 0.155.0
-      '@oxc-parser/binding-linux-x64-musl': 0.155.0
-      '@oxc-parser/binding-openharmony-arm64': 0.155.0
-      '@oxc-parser/binding-win32-arm64-msvc': 0.155.0
-      '@oxc-parser/binding-win32-ia32-msvc': 0.155.0
-      '@oxc-parser/binding-win32-x64-msvc': 0.155.0
+      '@oxc-parser/binding-android-arm-eabi': 0.159.0
+      '@oxc-parser/binding-android-arm64': 0.159.0
+      '@oxc-parser/binding-darwin-arm64': 0.159.0
+      '@oxc-parser/binding-darwin-x64': 0.159.0
+      '@oxc-parser/binding-freebsd-x64': 0.159.0
+      '@oxc-parser/binding-linux-arm-gnueabihf': 0.159.0
+      '@oxc-parser/binding-linux-arm-musleabihf': 0.159.0
+      '@oxc-parser/binding-linux-arm64-gnu': 0.159.0
+      '@oxc-parser/binding-linux-arm64-musl': 0.159.0
+      '@oxc-parser/binding-linux-ppc64-gnu': 0.159.0
+      '@oxc-parser/binding-linux-riscv64-gnu': 0.159.0
+      '@oxc-parser/binding-linux-riscv64-musl': 0.159.0
+      '@oxc-parser/binding-linux-s390x-gnu': 0.159.0
+      '@oxc-parser/binding-linux-x64-gnu': 0.159.0
+      '@oxc-parser/binding-linux-x64-musl': 0.159.0
+      '@oxc-parser/binding-openharmony-arm64': 0.159.0
+      '@oxc-parser/binding-win32-arm64-msvc': 0.159.0
+      '@oxc-parser/binding-win32-ia32-msvc': 0.159.0
+      '@oxc-parser/binding-win32-x64-msvc': 0.159.0
 
   oxc-resolver@11.21.2:
     optionalDependencies:
@@ -25868,6 +25858,8 @@ snapshots:
       registry-auth-token: 5.1.1
       registry-url: 6.0.1
       semver: 7.8.5
+
+  package-manager-detector@1.10.0: {}
 
   package-manager-detector@1.9.0: {}
 
@@ -27460,12 +27452,12 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  storybook@11.0.7(@types/react@19.3.4)(react@19.3.1):
+  storybook@11.1.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.3.1)
       esbuild: 0.28.2
-      oxc-parser: 0.155.0
+      oxc-parser: 0.159.0
       oxc-resolver: 11.21.2
     optionalDependencies:
       '@types/react': 19.3.4
@@ -27763,18 +27755,17 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  taze@21.3.0:
+  taze@21.4.0:
     dependencies:
       '@antfu/ni': 30.6.0
-      '@henrygd/queue': 1.2.0
-      cac: 7.1.0
+      '@henrygd/queue': 1.2.1
+      cac: 7.1.1
       obug: 3.0.0
-      ofetch: 1.5.1
-      package-manager-detector: 1.9.0
+      package-manager-detector: 1.10.0
       pathe: 2.0.3
       pnpm-workspace-yaml: 1.9.1
       restore-cursor: 5.1.0
-      tinyexec: 1.3.1
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       unconfig: 7.5.0
       verkit: 0.5.0
@@ -27829,6 +27820,8 @@ snapshots:
   tinyexec@1.3.1: {}
 
   tinyexec@1.4.0: {}
+
+  tinyexec@1.6.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -28022,8 +28015,6 @@ snapshots:
   uc.micro@2.1.0: {}
 
   uc.micro@3.0.0: {}
-
-  ufo@1.6.4: {}
 
   uglify-js@3.19.3:
     optional: true
