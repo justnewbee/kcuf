@@ -8,9 +8,16 @@
   ],
   "license": "MIT",
   "sideEffects": false,
-  "main": "dist/cjs/index.js",
-  "module": "dist/esm/index.js",
-  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    }
+  },
   "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-canvas/canvas-marking-react",
   "repository": {
     "type": "git",
