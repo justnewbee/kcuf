@@ -8,11 +8,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/dialog",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/dialog",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -20,6 +20,12 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf-ui/dialog-core": "workspace:^",
+    "@kcuf-ui/icon": "workspace:^",
+    "@kcuf/fork-console-base-theme": "workspace:^",
+    "lodash": "^4.18.1"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -52,12 +58,6 @@
     "react": ">=19.0.0",
     "react-dom": ">=19.0.0",
     "styled-components": ">=6.0.0"
-  },
-  "dependencies": {
-    "@kcuf-ui/dialog-core": "workspace:^",
-    "@kcuf-ui/icon": "workspace:^",
-    "@kcuf/fork-console-base-theme": "workspace:^",
-    "lodash": "^4.18.1"
   },
   "scripts": {
     "start": "storybook dev -p 6006",

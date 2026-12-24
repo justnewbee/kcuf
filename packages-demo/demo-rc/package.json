@@ -12,11 +12,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-demo/demo-rc",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-demo/demo-rc",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -24,6 +24,15 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf-hook/use-controllable": "workspace:^",
+    "@kcuf-ui/codemirror-headless": "workspace:^",
+    "@kcuf-ui/form-headless": "workspace:^",
+    "@kcuf-ui/icon-base": "workspace:^",
+    "@kcuf-ui/input-switch-headless": "workspace:^",
+    "json5": "^2.2.3",
+    "lodash": "^4.18.1"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -52,15 +61,6 @@
     "@babel/runtime": ">=7.0.0",
     "react": ">=19.0.0",
     "styled-components": ">=6.0.0"
-  },
-  "dependencies": {
-    "@kcuf-hook/use-controllable": "workspace:^",
-    "@kcuf-ui/codemirror-headless": "workspace:^",
-    "@kcuf-ui/form-headless": "workspace:^",
-    "@kcuf-ui/icon-base": "workspace:^",
-    "@kcuf-ui/input-switch-headless": "workspace:^",
-    "json5": "^2.2.3",
-    "lodash": "^4.18.1"
   },
   "scripts": {
     "start": "storybook dev -p 6006",

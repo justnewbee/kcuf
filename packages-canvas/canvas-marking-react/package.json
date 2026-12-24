@@ -11,11 +11,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-canvas/canvas-marking-react",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-canvas/canvas-marking-react",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -23,6 +23,12 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf-hook/use-is-unmounted": "workspace:^",
+    "@kcuf/canvas-marking": "workspace:^",
+    "immer": "^11.2.26",
+    "lodash": "^4.18.1"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -50,12 +56,6 @@
   "peerDependencies": {
     "@babel/runtime": ">=7.0.0",
     "react": ">=19.0.0"
-  },
-  "dependencies": {
-    "@kcuf-hook/use-is-unmounted": "workspace:^",
-    "@kcuf/canvas-marking": "workspace:^",
-    "immer": "^11.2.26",
-    "lodash": "^4.18.1"
   },
   "scripts": {
     "start": "storybook dev -p 6006",

@@ -18,11 +18,11 @@
       "require": "./dist/cjs/index.js"
     }
   },
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-intl/intl-factory-core",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-intl/intl-factory-core",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -30,6 +30,10 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@formatjs/intl": "^6.2.3",
+    "@kcuf/intl-helper": "workspace:^"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -45,10 +49,6 @@
   },
   "peerDependencies": {
     "@babel/runtime": ">=7.0.0"
-  },
-  "dependencies": {
-    "@formatjs/intl": "^6.2.3",
-    "@kcuf/intl-helper": "workspace:^"
   },
   "scripts": {
     "build:clean": "rimraf dist",

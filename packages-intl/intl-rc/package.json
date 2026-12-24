@@ -21,11 +21,11 @@
       "require": "./dist/cjs/index.js"
     }
   },
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-intl/intl-rc",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-intl/intl-rc",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",

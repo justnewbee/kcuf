@@ -8,11 +8,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-canvas/canvas-particles",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-canvas/canvas-particles",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -20,6 +20,10 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf/asset-loader": "workspace:^",
+    "@kcuf/canvas-helper": "workspace:^"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -41,10 +45,6 @@
   },
   "peerDependencies": {
     "@babel/runtime": ">=7.0.0"
-  },
-  "dependencies": {
-    "@kcuf/asset-loader": "workspace:^",
-    "@kcuf/canvas-helper": "workspace:^"
   },
   "scripts": {
     "start": "storybook dev -p 6006",

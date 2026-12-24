@@ -32,16 +32,8 @@ module.exports = {
       'description',
       'keywords',
       'license',
-      'type',
       'private',
-      // link, people, repo, publish
-      'homepage',
-      'repository',
-      'bugs',
-      'author', // omitted non-standard "authors"
-      'contributors',
-      'funding',
-      'publishConfig',
+      'type',
       // output
       'sideEffects',
       'files', // omitted legacy "directories"
@@ -53,6 +45,14 @@ module.exports = {
       'types', // omitted "typesVersions"
       'bin',
       'man',
+      // link, people, repo, publish
+      'homepage',
+      'repository',
+      'bugs',
+      'author', // omitted non-standard "authors"
+      'contributors',
+      'funding',
+      'publishConfig',
       // env
       'devEngines',
       'engines',

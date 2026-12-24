@@ -12,11 +12,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-hook/use-route-query",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-hook/use-route-query",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -24,6 +24,11 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf/base64": "workspace:^",
+    "json5": "^2.2.3",
+    "lodash": "^4.18.1"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -47,11 +52,6 @@
     "@babel/runtime": ">=7.0.0",
     "react": ">=19.0.0",
     "react-router": ">=7.0.0"
-  },
-  "dependencies": {
-    "@kcuf/base64": "workspace:^",
-    "json5": "^2.2.3",
-    "lodash": "^4.18.1"
   },
   "scripts": {
     "build:clean": "rimraf dist",

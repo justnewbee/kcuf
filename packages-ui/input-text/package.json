@@ -8,11 +8,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/input-text",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/input-text",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -20,6 +20,12 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf-ui/icon": "workspace:^",
+    "@kcuf-ui/input-text-headless": "workspace:^",
+    "@kcuf/fork-console-base-theme": "workspace:^",
+    "@kcuf/styled-mixin": "workspace:^"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -48,12 +54,6 @@
     "@babel/runtime": ">=7.0.0",
     "react": ">=19.0.0",
     "styled-components": ">=6.0.0"
-  },
-  "dependencies": {
-    "@kcuf-ui/icon": "workspace:^",
-    "@kcuf-ui/input-text-headless": "workspace:^",
-    "@kcuf/fork-console-base-theme": "workspace:^",
-    "@kcuf/styled-mixin": "workspace:^"
   },
   "scripts": {
     "start": "storybook dev -p 6006",

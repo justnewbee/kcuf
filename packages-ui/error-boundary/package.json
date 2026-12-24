@@ -8,11 +8,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/error-boundary",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/error-boundary",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -21,6 +21,7 @@
   "publishConfig": {
     "access": "public"
   },
+  "dependencies": {},
   "devDependencies": {
     "@babel/cli": "^7.29.7",
     "@babel/core": "^7.29.7",
@@ -49,7 +50,6 @@
     "react": ">=19.0.0",
     "styled-components": ">=6.0.0"
   },
-  "dependencies": {},
   "scripts": {
     "start": "storybook dev -p 6006",
     "build:clean": "rimraf dist",

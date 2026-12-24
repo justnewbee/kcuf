@@ -5,11 +5,11 @@
   "keywords": [],
   "license": "MIT",
   "main": "index.json",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-config/ts-config",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-config/ts-config",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",

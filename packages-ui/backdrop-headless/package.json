@@ -8,11 +8,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/backdrop-headless",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/backdrop-headless",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -20,6 +20,13 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf-hook/use-is-unmounted": "workspace:^",
+    "@kcuf/mere-dom": "workspace:^",
+    "@kcuf/messenger": "workspace:^",
+    "@kcuf/sandbox-escape": "workspace:^",
+    "immer": "^11.2.26"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -39,13 +46,6 @@
   "peerDependencies": {
     "@babel/runtime": ">=7.0.0",
     "react": ">=19.0.0"
-  },
-  "dependencies": {
-    "@kcuf-hook/use-is-unmounted": "workspace:^",
-    "@kcuf/mere-dom": "workspace:^",
-    "@kcuf/messenger": "workspace:^",
-    "@kcuf/sandbox-escape": "workspace:^",
-    "immer": "^11.2.26"
   },
   "scripts": {
     "build:clean": "rimraf dist",

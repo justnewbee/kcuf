@@ -5,11 +5,11 @@
   "keywords": [],
   "license": "MIT",
   "main": "index.js",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-config/npm-package-json-lint-config",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-config/npm-package-json-lint-config",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -18,14 +18,14 @@
   "publishConfig": {
     "access": "public"
   },
+  "dependencies": {
+    "npm-package-json-lint-config-default": "^10.0.0"
+  },
   "devDependencies": {
     "npm-package-json-lint": "^11.6.0"
   },
   "peerDependencies": {
     "npm-package-json-lint": ">=9.0.0"
-  },
-  "dependencies": {
-    "npm-package-json-lint-config-default": "^10.0.0"
   },
   "gitHead": "4260da192db9f44221e3dfa40f520fb3e3cc950a"
 }

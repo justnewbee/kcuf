@@ -8,11 +8,11 @@
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
   "types": "dist/types/index.d.ts",
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/kcuf-ui",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-ui/kcuf-ui",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -20,6 +20,16 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf-ui/backdrop": "workspace:^",
+    "@kcuf-ui/button": "workspace:^",
+    "@kcuf-ui/dialog": "workspace:^",
+    "@kcuf-ui/form": "workspace:^",
+    "@kcuf-ui/icon": "workspace:^",
+    "@kcuf-ui/icon-base": "workspace:^",
+    "@kcuf-ui/input-switch": "workspace:^",
+    "@kcuf-ui/input-text": "workspace:^"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -38,16 +48,6 @@
     "@babel/runtime": ">=7.0.0",
     "react": ">=19.0.0",
     "styled-components": ">=6.0.0"
-  },
-  "dependencies": {
-    "@kcuf-ui/backdrop": "workspace:^",
-    "@kcuf-ui/button": "workspace:^",
-    "@kcuf-ui/dialog": "workspace:^",
-    "@kcuf-ui/form": "workspace:^",
-    "@kcuf-ui/icon": "workspace:^",
-    "@kcuf-ui/icon-base": "workspace:^",
-    "@kcuf-ui/input-switch": "workspace:^",
-    "@kcuf-ui/input-text": "workspace:^"
   },
   "scripts": {
     "build:clean": "rimraf dist",

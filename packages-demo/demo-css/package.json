@@ -6,11 +6,11 @@
   "license": "MIT",
   "private": true,
   "sideEffects": false,
+  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-demo/demo-css",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/justnewbee/kcuf.git"
   },
-  "homepage": "https://github.com/justnewbee/kcuf/tree/main/packages-demo/demo-css",
   "bugs": "https://github.com/justnewbee/kcuf/issues",
   "author": {
     "name": "Jianchun Wang",
@@ -18,6 +18,11 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "dependencies": {
+    "@kcuf/demo-rc": "workspace:^",
+    "react": "^19.3.1",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",
@@ -38,11 +43,6 @@
     "less": "^4.9.1",
     "storybook": "^11.1.0",
     "typescript": "^6.0.3"
-  },
-  "dependencies": {
-    "@kcuf/demo-rc": "workspace:^",
-    "react": "^19.3.1",
-    "styled-components": "^6.7.0"
   },
   "scripts": {
     "start": "storybook dev -p 6006",
