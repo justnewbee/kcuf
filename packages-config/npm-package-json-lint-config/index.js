@@ -25,60 +25,65 @@ module.exports = {
     'prefer-alphabetical-devDependencies': 'error',
     'prefer-alphabetical-optionalDependencies': 'error',
     'prefer-alphabetical-bundledDependencies': 'error',
-    'prefer-property-order': ['error', [
-      // basic info
+    'prefer-property-order': ['error', [ // Partially from the order in https://docs.npmjs.com/cli/v10/configuring-npm/package-json
+      // basic info (human-facing "about")
       'name',
       'version',
-      'type',
       'description',
       'keywords',
       'license',
-      // output
+      'type',
       'private',
-      'sideEffects',
-      'files',
-      'exports',
-      'main',
-      'module',
-      'umd',
-      'browser',
-      'types',
-      'directories',
-      'bin',
-      'man',
-      // repo info
-      'repository',
-      'workspaces',
+      // link, people, repo, publish
       'homepage',
+      'repository',
       'bugs',
-      'author',
-      'authors',
+      'author', // omitted non-standard "authors"
       'contributors',
       'funding',
       'publishConfig',
+      // output
+      'sideEffects',
+      'files', // omitted legacy "directories"
+      'exports',
+      'imports',
+      'main',
+      'module',
+      'browser',
+      'types', // omitted "typesVersions"
+      'bin',
+      'man',
       // env
+      'devEngines',
+      'engines',
       'os',
       'cpu',
-      'engines',
-      // dep
       'packageManager',
+      // monorepo
+      'workspaces',
+      // deps
+      'dependencies',
       'devDependencies',
-      'bundleDependencies',
       'peerDependencies',
       'peerDependenciesMeta',
+      'bundleDependencies', // omitted alias "bundledDependencies"
       'optionalDependencies',
-      'dependencies',
-      'overrides',
-      // config
-      'pre-commit',
-      'lint-staged',
-      'eslintConfig',
-      'stylelint',
-      'npmpackagejsonlint',
+      'overrides', // omitted non-standard "resolutions" which is from yarn v1
+      // tooling config
+      'browserslist',
       'babel',
       'browserify',
+      'eslintConfig',
+      'stylelint',
+      'prettier',
+      'lint-staged',
+      'pre-commit',
+      'npmpackagejsonlint',
+      'jest',
+      'ava',
+      'nyc',
+      // npm runtime (config -> npm_package_config_* env, scripts)
       'config',
-      // npm run
       'scripts'
     ]]
   }
