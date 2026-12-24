@@ -59,7 +59,7 @@ const localeZhCn = {
   'html:without_html': '我有 <code>HTML</code>，但没有指令。',
   'plain:multiline': `第一行
 第二行`
-};
+} satisfies typeof localeEnUs;
 
 const messagesMap = {
   'en-US': localeEnUs,

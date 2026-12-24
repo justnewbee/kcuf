@@ -22,7 +22,7 @@ import {
   durationFromMilliseconds
 } from './util';
 
-export default function intlFactory<M extends TIntlMessagesBase>(messagesMap: TIntlMessagesMap<M>, {
+export default function intlFactory<M extends TIntlMessagesBase, L extends string = string>(messagesMap: TIntlMessagesMap<M, L>, {
   locale,
   defaultLocale
 }: IIntlFactoryOptions = {}): IIntlFn<M> {

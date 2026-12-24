@@ -19,14 +19,14 @@ import {
 /**
  * 获得 HTML 和多行字符串扩展了的 intl 方法
  */
-export default function intlFactory<M extends IntlMessagesBase>(messagesMap: IntlMessagesMap<M>, {
+export default function intlFactory<M extends IntlMessagesBase, L extends string = string>(messagesMap: IntlMessagesMap<M, L>, {
   locale,
   defaultLocale,
   instructionSeparator = '!',
   htmlInstruction = 'html',
   linesInstruction = 'lines'
 }: IIntlFactoryOptions = {}): IIntlFnX<M> {
-  const intl = intlFactoryCore(messagesMap, {
+  const intl = intlFactoryCore<M, L>(messagesMap, {
     locale,
     defaultLocale
   });

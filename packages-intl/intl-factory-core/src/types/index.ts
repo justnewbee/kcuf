@@ -8,7 +8,10 @@ import {
 
 export type TIntlMessagesBase = Record<string, string>;
 
-export type TIntlMessagesMap<M extends TIntlMessagesBase> = Record<string, M>;
+/**
+ * Locale 与 Messages 映射，M 限定每个语言包下必须有的 key-value 对，L 限定必须设置哪些语言
+ */
+export type TIntlMessagesMap<M extends TIntlMessagesBase, L extends string = string> = Record<L, M>;
 
 export interface IIntlFactoryOptions {
   locale?: string;
