@@ -1,6 +1,6 @@
 /**
- * 预处理 locale string 避免 Intl.getCanonicalLocales 报错「RangeError: invalid language tag」，
- * 类似 zh_CN、zhCN、zh CN 等都会报错，但 zhCnn 不会。
+ * Preprocess locale string to avoid Intl.getCanonicalLocales throwing「RangeError: invalid language tag」，
+ * similar to zh_CN、zhCN、zh CN etc. will throw error, but zhCnn will not.
  */
 export default function preprocessLocale(locale: string): string {
   return locale.trim()

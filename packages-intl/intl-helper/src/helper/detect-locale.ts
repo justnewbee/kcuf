@@ -1,5 +1,9 @@
 import resolveLocale from './resolve-locale';
 
+/**
+ * Detect locale from current environment, if no locale detected, fallback to `fallbackLocale` if provided,
+ * otherwise fallback to `en-US`.
+ */
 export default function detectLocale(fallbackLocale?: string): string {
   let locale;
   

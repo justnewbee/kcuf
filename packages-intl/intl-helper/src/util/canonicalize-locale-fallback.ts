@@ -1,3 +1,6 @@
+/**
+ * Canonicalize locale string fallback solution.
+ */
 export default function canonicalizeLocaleFallback(locale: string): string {
   return locale.split('-').filter(Boolean).map((v, i) => {
     const lower = v.toLowerCase();

@@ -2,6 +2,9 @@ import {
   TIntlValues
 } from '../types';
 
+/**
+ * Escape intl values to prevent XSS.
+ */
 export default function escapeIntlValues(values: TIntlValues): TIntlValues {
   const sanitized = {
     ...values
