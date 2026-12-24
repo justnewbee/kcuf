@@ -1,6 +1,6 @@
 {
   "name": "@kcuf/intl-factory",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Intl factory with react support.",
   "keywords": [
     "intl",
