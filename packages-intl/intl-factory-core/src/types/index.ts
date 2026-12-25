@@ -11,12 +11,12 @@ export type TIntlMessagesBase = Record<string, string>;
 /**
  * Locale 与 Messages 映射，M 限定每个语言包下必须有的 key-value 对，L 限定必须设置哪些语言
  */
-export type TIntlMessagesMap<M extends TIntlMessagesBase, L extends string = string> = Record<L, M>;
+export type TIntlMessagesMap<L extends string, M extends TIntlMessagesBase> = Record<L, M>;
 
-export interface IIntlFactoryOptions {
-  locale?: string;
-  defaultLocale?: string;
-}
+/**
+ * 有 extends 时，返回的 intl 可用的 messages 为双方 key 的并集；无 extends（E 为 never）时保持 M 不变
+ */
+export type TIntlMessagesMerge<M extends TIntlMessagesBase, E extends TIntlMessagesBase = never> = [E] extends [never] ? M : M & E;
 
 export interface IIntlCore extends Omit<IntlShape, 'formatMessage' | '$t' | 'formatDuration' | 'formatDurationToParts'> {}
 
@@ -30,7 +30,7 @@ export interface IIntlFn<M extends TIntlMessagesBase> extends IIntlCore {
   /**
    * 「新增」同时格式化日期与时间
    */
-  formatDateTime(value: Parameters<Intl.DateTimeFormat['format']>[0]): string;
+  formatDateTime(value?: Parameters<Intl.DateTimeFormat['format']>[0] | null): string;
   /**
    * 「替换」格式化时长，传入毫秒数
    */
@@ -39,4 +39,13 @@ export interface IIntlFn<M extends TIntlMessagesBase> extends IIntlCore {
    * 「替换」格式化时长并返回 Parts，传入毫秒数
    */
   formatDurationToParts(value: number, options?: FormatDurationOptions): ReturnType<IntlShape['formatDurationToParts']>;
+}
+
+export interface IIntlFactoryOptions<E extends TIntlMessagesBase = never> {
+  locale?: string;
+  defaultLocale?: string;
+  /**
+   * 继承已有 intl 实例的 messages，相同的 key 以当前 messagesMap 为准
+   */
+  extends?: IIntlFn<E>;
 }

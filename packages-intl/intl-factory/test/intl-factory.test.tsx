@@ -13,6 +13,7 @@ import {
   cleanup,
   render
 } from '@testing-library/react';
+import intlFactoryCore from '@kcuf/intl-factory-core';
 
 import intlFactory from '../src';
 
@@ -73,7 +74,7 @@ afterEach(() => {
 
 describe('intlFactory(messagesMap, options?): IIntlX', () => {
   test('returns formatted string without instructions', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     
     expect(typeof intl('hello:world')).toBe('string');
     expect(intl('hello:world')).toBe('Hello, World!');
@@ -84,7 +85,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('does not render HTML in messages or values without the html instruction', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const text = intl('hello:{user}', {
       user: '<b>World</b>'
     });
@@ -100,14 +101,14 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('uses the given locale and default locale', () => {
-    const intlZhCn = intlFactory<typeof localeEnUs>(messagesMap, {
+    const intlZhCn = intlFactory(messagesMap, {
       locale: 'zh-CN',
       defaultLocale: 'en-US'
     });
     
     expect(intlZhCn('hello:world')).toBe('你好，世界！');
     
-    const intlFallback = intlFactory<typeof localeEnUs>(messagesMap, {
+    const intlFallback = intlFactory(messagesMap, {
       locale: 'fr-FR',
       defaultLocale: 'zh-CN'
     });
@@ -116,7 +117,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('renders HTML when the html instruction is in the key', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>{intl('message!html')}</>);
@@ -128,7 +129,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('renders text without tags when the html instruction is in the key', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>
@@ -142,7 +143,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('escapes values before inserting them into HTML messages when shouldEscapeValues is true', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>
@@ -160,7 +161,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('does not escape values before inserting them into HTML messages by default', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>
@@ -196,7 +197,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('renders lines when the lines instruction is in the key', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>{intl('message!lines')}</>);
@@ -216,7 +217,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('does not render HTML in lines-only messages', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>
@@ -230,7 +231,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('renders HTML and lines together when both instructions are present', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>{intl('message!html!lines')}</>);
@@ -242,7 +243,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('escapes values before inserting them into HTML lines when shouldEscapeValues is true', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const {
       container
     } = render(<>
@@ -260,7 +261,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('supports explicit instructionsOverride', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const html = render(<>
       {intl('html:without_html', undefined, {
         html: true
@@ -280,7 +281,7 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('allows instructionsOverride to override instructions in the key', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     const htmlOff = render(<>
       {intl('message!html', undefined, {
         html: false
@@ -302,13 +303,12 @@ describe('intlFactory(messagesMap, options?): IIntlX', () => {
   });
   
   test('supports custom instruction options', () => {
-    const locale = {
-      'greeting/raw': 'Hello, <em>World</em>!',
-      'greeting/multi': `Line 1
+    const intl = intlFactory({
+      'en-US': {
+        'greeting/raw': 'Hello, <em>World</em>!',
+        'greeting/multi': `Line 1
 Line 2`
-    };
-    const intl = intlFactory<typeof locale>({
-      'en-US': locale
+      }
     }, {
       instructionSeparator: '/',
       htmlInstruction: 'raw',
@@ -325,7 +325,7 @@ Line 2`
   });
   
   test('exposes IntlShape members on the returned function', () => {
-    const intl = intlFactory<typeof localeEnUs>(messagesMap);
+    const intl = intlFactory(messagesMap);
     
     expect(typeof intl).toBe('function');
     expect(intl.locale).toBe('en-US');
@@ -334,5 +334,126 @@ Line 2`
     expect(typeof intl.formatDate).toBe('function');
     expect('formatMessage' in intl).toBe(false);
     expect('$t' in intl).toBe(false);
+  });
+});
+
+describe('intlFactory(messagesMap, { extends })', () => {
+  test('inherits messages and instructions from the extended intl', () => {
+    const base = intlFactory(messagesMap);
+    const extended = intlFactory({
+      'en-US': {
+        title: 'Title'
+      }
+    }, {
+      extends: base
+    });
+    
+    expect(extended('title')).toBe('Title');
+    expect(extended('hello:{user}', {
+      user: 'World'
+    })).toBe('Hello, World!');
+    
+    const {
+      container
+    } = render(<>{extended('message!html')}</>);
+    
+    expect(container.querySelector('span.kcuf-intl strong')?.textContent).toBe('bold');
+  });
+  
+  test('prefers own messages over the inherited ones', () => {
+    const base = intlFactory({
+      'en-US': {
+        greeting: 'Hello',
+        farewell: 'Bye'
+      }
+    });
+    const extended = intlFactory({
+      'en-US': {
+        greeting: 'Hi'
+      }
+    }, {
+      extends: base
+    });
+    
+    expect(extended('greeting')).toBe('Hi');
+    expect(extended('farewell')).toBe('Bye');
+    expect(extended.getOriginalMessage('greeting')).toBe('Hi');
+  });
+  
+  test('prefers own message for instruction keys over the inherited ones', () => {
+    const base = intlFactory({
+      'en-US': {
+        'message!html': 'Text with <strong>base</strong>.',
+        'hello:{user}': 'Hello, {user}!'
+      }
+    });
+    const extended = intlFactory({
+      'en-US': {
+        'message!html': 'Text with <em>child</em>.'
+      }
+    }, {
+      extends: base
+    });
+    const {
+      container
+    } = render(<>{extended('message!html')}</>);
+    
+    expect(container.querySelector('span.kcuf-intl em')?.textContent).toBe('child');
+    expect(container.querySelector('strong')).toBeNull();
+    expect(extended('hello:{user}', {
+      user: 'World'
+    })).toBe('Hello, World!');
+  });
+  
+  test('prefers leaf overrides in multi-level extends', () => {
+    const base = intlFactory({
+      'en-US': {
+        a: 'Base A',
+        b: 'Base B'
+      }
+    });
+    const middle = intlFactory({
+      'en-US': {
+        a: 'Middle A'
+      }
+    }, {
+      extends: base
+    });
+    const leaf = intlFactory({
+      'en-US': {
+        b: 'Leaf B'
+      }
+    }, {
+      extends: middle
+    });
+    
+    expect(leaf('a')).toBe('Middle A');
+    expect(leaf('b')).toBe('Leaf B');
+  });
+  
+  test('supports extending a core intl and multi-level extends', () => {
+    const coreBase = intlFactoryCore({
+      'en-US': {
+        a: 'A'
+      }
+    });
+    const middle = intlFactory({
+      'en-US': {
+        b: 'B'
+      }
+    }, {
+      extends: coreBase
+    });
+    const leaf = intlFactory({
+      'en-US': {
+        c: 'C'
+      }
+    }, {
+      extends: middle
+    });
+    
+    expect(leaf('a')).toBe('A');
+    expect(leaf('b')).toBe('B');
+    expect(leaf('c')).toBe('C');
   });
 });

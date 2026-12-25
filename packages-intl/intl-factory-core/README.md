@@ -6,6 +6,7 @@
 
 * ⚡ **简化调用**：`intl(key, values?)` 直接对应 `formatMessage({ id: key }, values)`，不用每次手写 `{ id }` 对象
 * 🔒 **TS 约束 key**：messagesMap 按 `Record<string, M>` 传入，`M` 的键就是合法 message key，`intl` 的 key 参数被限定为 `keyof M`；写错 key 会在编译期报错，并带有 IDE 自动补全
+* 🧬 **可继承已有 intl**：通过 `extends` 传入另一个 `IntlFn`，继承其 messages，返回类型自动合并双方 key（`keyof (M & E)`）；未传 `extends` 时返回类型保持 `IntlFn<M>` 不变
 * 🌐 **locale 归一化**：`locale`、`defaultLocale` 以及 messagesMap 的 key 都会先经过预处理和规范化，`zh_CN`、`zhCN`、`ZH-hant-tw` 等写法都能正确匹配
 * 🔁 **消息回退**：查找顺序为 `locale` → `defaultLocale` → `en-US`，当前 locale 缺失的文案会由兜底 locale 补上
 * 🧩 **保留 IntlShape 能力**：返回的 `intl` 同时保留 `formatNumber`、`formatDate`、`locale` 等成员；仅移除了 `formatMessage` 及其别名 `$t`，因为 `intl` 本身就是它们的简化
@@ -33,7 +34,9 @@ const intl = intlFactory({
   'zh-CN': {
     'greeting_{name}': '你好，{name}!'
   }
-}, 'zh-CN');
+}, {
+  locale: 'zh-CN'
+});
 
 intl('greeting_{name}', {
   name: 'World'
@@ -72,13 +75,37 @@ intl.formatMessage({
 
 ## API
 
-### `intlFactory(messagesMap, locale?, defaultLocale?): IntlFn<M>`
+### `intlFactory(messagesMap, options?): IntlFn<M & E>`
 
 | 参数 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
 | `messagesMap` | `Record<string, M>` | - | 以 locale 为 key、message 映射为 value 的对象 |
-| `locale` | `string` | `'en-US'` | 目标 locale |
-| `defaultLocale` | `string` | `'en-US'` | 目标 locale 缺少 key 时使用的兜底 locale |
+| `options.locale` | `string` | `'en-US'` | 目标 locale |
+| `options.defaultLocale` | `string` | `'en-US'` | 目标 locale 缺少 key 时使用的兜底 locale |
+| `options.extends` | `IntlFn<E>` | - | 要继承的 intl 实例，继承其 messages；相同 key 以当前 `messagesMap` 为准 |
+
+未传 `extends` 时，泛型 `E` 默认为 `never`，返回值类型为 `IntlFn<M>`；传入 `extends` 时，返回值类型为 `IntlFn<M & E>`，即合法 key 为 `keyof M | keyof E`，可多层继承：
+
+```ts
+const base = intlFactory({
+  'en-US': {
+    greeting: 'Hello, {name}!'
+  }
+});
+const extended = intlFactory({
+  'en-US': {
+    title: 'Title'
+  }
+}, {
+  extends: base
+});
+
+extended('greeting', {
+  name: 'World'
+}); // → 'Hello, World!'
+extended('title'); // → 'Title'
+extended('missing'); // 💥 编译报错：既不是 M 也不是 E 的 key
+```
 
 返回值 `intl` 是可调用的 `IntlFn<M>`（`IntlShape` 的扩展）：
 
@@ -115,7 +142,7 @@ intl.formatDurationToParts(1500); // 同上，返回 parts 数组
 | --- | --- | --- | --- |
 | 调用入口 | 需要 `intl.formatMessage({ id }, values, opts)` | 直接 `intl(key, values?, shouldEscapeValues?)` | 省略每次构造 `{ id }` 对象，key 受 `keyof M` 约束，写错可在编译期发现 |
 | `formatMessage` / `$t` | 支持 HTML/JSX 标签解析，返回 `string \| T \| Array` | 移除，由可调用的 `intl` 取代；内部固定 `ignoreTag: true` | 纯文本场景返回值稳定为 `string`，避免标签解析差异与缺失 variable 报错 |
-| `locale` / `defaultLocale` / `messages` | 直接使用传入的配置 | 先归一化 locale，并按 `locale → defaultLocale → en-US` 合并 messages 后再交给 `createIntl` | 兼容 `zh_CN`、`zhCN`、`ZH-hant-tw` 等写法，调用方无需自己挑选文案与兜底 |
+| `locale` / `defaultLocale` / `messages` | 直接使用传入的配置 | 若指定 `extends`，先继承其 messages；再归一化 locale，并按 `locale → defaultLocale → en-US` 合并 messages 后交给 `createIntl` | 兼容 `zh_CN`、`zhCN`、`ZH-hant-tw` 等写法，调用方无需自己挑选文案与兜底 |
 | `formatDateTime(value)` | 不存在（只有分开的 `formatDate` 与 `formatTime`） | 新增；`value` 为 falsy（`0`、`''`、`null`、`undefined` 等）时返回 `''`，否则返回 `${formatDate(value)} ${formatTime(value)}` | 原生没有同时输出日期与时间的方法；falsy 直接返回空串，避免输出 1970 年或当前时间这类意外结果 |
 | `formatDuration(value, options?)` | 接收 `DurationInput` 对象（如 `{ hours: 1 }`）或 ISO 8601 字符串 | 改为接收非负毫秒数，内部拆分为 `days`/`hours`/`minutes`/`seconds`/`milliseconds` 后交给 `Intl.DurationFormat`；默认 `style: 'narrow'` | 业务里的耗时/时间差通常就是毫秒数，构造 `DurationInput` 或 ISO 字符串非常不实际；`narrow` 输出更紧凑 |
 | `formatDurationToParts(value, options?)` | 接收 `DurationInput` 对象或 ISO 8601 字符串，返回 parts | 改为接收非负毫秒数，返回 parts 数组；默认 `style: 'narrow'` | 与 `formatDuration` 保持参数一致，避免两个方法一个吃毫秒、一个吃对象 |

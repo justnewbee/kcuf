@@ -136,6 +136,8 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
     const date = new Date(2026, 11, 16, 10, 30, 5);
     
     expect(intl.formatDateTime(date)).toBe('2026/12/16 10:30');
+    expect(intl.formatDateTime()).toBe('');
+    expect(intl.formatDateTime(0)).toBe('1970/1/1 08:00');
   });
   
   test('formats duration in milliseconds with formatDuration', () => {
@@ -157,32 +159,26 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
   test('formats duration parts in milliseconds with formatDurationToParts', () => {
     const intl = intlFactory(messagesMap);
     
-    expect(intl.formatDurationToParts(1500)).toEqual([
-      {
-        type: 'integer',
-        value: '1',
-        unit: 'second'
-      },
-      {
-        type: 'unit',
-        value: 's',
-        unit: 'second'
-      },
-      {
-        type: 'literal',
-        value: ' '
-      },
-      {
-        type: 'integer',
-        value: '500',
-        unit: 'millisecond'
-      },
-      {
-        type: 'unit',
-        value: 'ms',
-        unit: 'millisecond'
-      }
-    ]);
+    expect(intl.formatDurationToParts(1500)).toEqual([{
+      type: 'integer',
+      value: '1',
+      unit: 'second'
+    }, {
+      type: 'unit',
+      value: 's',
+      unit: 'second'
+    }, {
+      type: 'literal',
+      value: ' '
+    }, {
+      type: 'integer',
+      value: '500',
+      unit: 'millisecond'
+    }, {
+      type: 'unit',
+      value: 'ms',
+      unit: 'millisecond'
+    }]);
   });
   
   test('falls back to the key itself when the message does not exist', () => {
@@ -277,5 +273,174 @@ describe('intlFactory(messagesMap, locale?, defaultLocale?): IIntlT', () => {
     expect(errorSpy).not.toHaveBeenCalled();
     
     errorSpy.mockRestore();
+  });
+});
+
+describe('intlFactory(messagesMap, { extends })', () => {
+  test('inherits messages from the extended intl', () => {
+    const baseIntl = intlFactory({
+      'en-US': {
+        greeting: 'Hello, {name}!',
+        farewell: 'Bye'
+      }
+    });
+    const extendedIntl = intlFactory({
+      'en-US': {
+        title: 'Title'
+      }
+    }, {
+      extends: baseIntl
+    });
+    
+    expect(extendedIntl('greeting', {
+      name: 'World'
+    })).toBe('Hello, World!');
+    expect(extendedIntl('farewell')).toBe('Bye');
+    expect(extendedIntl('title')).toBe('Title');
+  });
+  
+  test('prefers own messages over the inherited ones', () => {
+    const baseIntl = intlFactory({
+      'en-US': {
+        greeting: 'Hello',
+        farewell: 'Bye'
+      }
+    });
+    const extendedIntl = intlFactory({
+      'en-US': {
+        greeting: 'Hi'
+      }
+    }, {
+      extends: baseIntl
+    });
+    
+    expect(extendedIntl('greeting')).toBe('Hi');
+    expect(extendedIntl('farewell')).toBe('Bye');
+    expect(extendedIntl.getOriginalMessage('greeting')).toBe('Hi');
+    expect(extendedIntl.getOriginalMessage('farewell')).toBe('Bye');
+  });
+  
+  test('prefers own locale messages over the inherited ones', () => {
+    const baseIntl = intlFactory({
+      'en-US': {
+        greeting: 'Hello'
+      },
+      'zh-CN': {
+        greeting: '你好'
+      }
+    }, {
+      locale: 'zh-CN'
+    });
+    const extendedIntl = intlFactory({
+      'en-US': {
+        greeting: 'Hello'
+      },
+      'zh-CN': {
+        greeting: '嗨'
+      }
+    }, {
+      locale: 'zh-CN',
+      extends: baseIntl
+    });
+    
+    expect(extendedIntl('greeting')).toBe('嗨');
+    expect(extendedIntl.getOriginalMessage('greeting')).toBe('嗨');
+  });
+  
+  test('prefers leaf overrides over the middle and base ones', () => {
+    const baseIntl = intlFactory({
+      'en-US': {
+        a: 'Base A',
+        b: 'Base B'
+      }
+    });
+    const middleIntl = intlFactory({
+      'en-US': {
+        a: 'Middle A'
+      }
+    }, {
+      extends: baseIntl
+    });
+    const leafIntl = intlFactory({
+      'en-US': {
+        b: 'Leaf B'
+      }
+    }, {
+      extends: middleIntl
+    });
+    
+    expect(leafIntl('a')).toBe('Middle A');
+    expect(leafIntl('b')).toBe('Leaf B');
+  });
+  
+  test('resolves inherited messages with the locale of the extended intl', () => {
+    const baseIntl = intlFactory({
+      'en-US': {
+        greeting: 'Hello'
+      },
+      'zh-CN': {
+        greeting: '你好'
+      }
+    }, {
+      locale: 'zh-CN'
+    });
+    const extendedIntl = intlFactory({
+      'en-US': {
+        title: 'Title'
+      }
+    }, {
+      locale: 'zh-CN',
+      extends: baseIntl
+    });
+    
+    expect(extendedIntl('greeting')).toBe('你好');
+    expect(extendedIntl('title')).toBe('Title');
+  });
+  
+  test('supports multi-level extends', () => {
+    const baseIntl = intlFactory({
+      'en-US': {
+        a: 'A'
+      }
+    });
+    const middleIntl = intlFactory({
+      'en-US': {
+        b: 'B'
+      }
+    }, {
+      extends: baseIntl
+    });
+    const leafIntl = intlFactory({
+      'en-US': {
+        c: 'C'
+      }
+    }, {
+      extends: middleIntl
+    });
+    
+    expect(leafIntl('a')).toBe('A');
+    expect(leafIntl('b')).toBe('B');
+    expect(leafIntl('c')).toBe('C');
+  });
+  
+  test('reads and escapes inherited messages', () => {
+    const baseIntl = intlFactory({
+      'en-US': {
+        greeting: 'Hello, {name}!'
+      }
+    });
+    const extendedIntl = intlFactory({
+      'en-US': {
+        title: 'Title'
+      }
+    }, {
+      extends: baseIntl
+    });
+    
+    expect(extendedIntl.getOriginalMessage('greeting')).toBe('Hello, {name}!');
+    expect(extendedIntl.getOriginalMessage('title')).toBe('Title');
+    expect(extendedIntl('greeting', {
+      name: '<b>World</b>'
+    }, true)).toBe('Hello, &lt;b&gt;World&lt;/b&gt;!');
   });
 });

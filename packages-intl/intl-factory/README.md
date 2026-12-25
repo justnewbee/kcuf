@@ -6,7 +6,7 @@
 
 ## 特性
 
-* ⚡ **继承 core 能力**：locale 归一化、消息回退（`locale` → `defaultLocale` → `en-US`）、TS key 约束、`IntlShape` 成员（`formatNumber`、`formatDate`、`locale` 等）全部来自 `@kcuf/intl-factory-core`
+* ⚡ **继承 core 能力**：locale 归一化、消息回退（`locale` → `defaultLocale` → `en-US`）、TS key 约束、`extends` 继承、`IntlShape` 成员（`formatNumber`、`formatDate`、`locale` 等）全部来自 `@kcuf/intl-factory-core`
 * 📝 **`!html` 指令**：key 中包含 `!html` 时，文案中的 HTML 会通过 `IntlRc` 渲染（`<span class="kcuf-intl">`）；`IntlRc` 在渲染前会移除 `script` / `style` 及 `img` 的 `onload` / `onerror` 属性
 * 📄 **`!lines` 指令**：key 中包含 `!lines` 时，文案按 `\n` 拆分为多行并渲染为结构化元素（`<div class="kcuf-intl">` 包裹）：
   - 普通行 → `<p>`
@@ -65,16 +65,41 @@ intl('message!lines'); // → <div class="kcuf-intl">...</div>（ReactElement，
 
 ## API
 
-### `intlFactory(messagesMap, options?): IntlT<M>`
+### `intlFactory(messagesMap, options?): IntlFn<M & E>`
 
 | 参数 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
 | `messagesMap` | `Record<string, M>` | - | 以 locale 为 key、message 映射为 value 的对象 |
 | `options.locale` | `string` | `'en-US'` | 目标 locale |
 | `options.defaultLocale` | `string` | `'en-US'` | 目标 locale 缺少 key 时使用的兜底 locale |
+| `options.extends` | `IntlFn<E>`（可为 core 或本包返回的 intl） | - | 要继承的 intl 实例，继承其 messages；相同 key 以当前 `messagesMap` 为准，可多层继承 |
 | `options.instructionSeparator` | `string` | `'!'` | 指令分隔符，key 按此字符拆分后识别指令 |
 | `options.htmlInstruction` | `string` | `'html'` | HTML 指令名 |
 | `options.linesInstruction` | `string` | `'lines'` | 多行指令名 |
+
+未传 `extends` 时泛型 `E` 默认为 `never`，返回值类型为 `IntlFn<M>`；传入后为 `IntlFn<M & E>`，合法 key 为 `keyof M | keyof E`，继承的 key 同样适用 `!html` / `!lines` 指令：
+
+```tsx
+const base = intlFactory({
+  'en-US': {
+    'greeting:{user}': 'Hello, {user}!',
+    'message!html': 'Text with <strong>bold</strong>.'
+  }
+});
+const extended = intlFactory({
+  'en-US': {
+    title: 'Title'
+  }
+}, {
+  extends: base
+});
+
+extended('greeting:{user}', {
+  user: 'World'
+}); // → 'Hello, World!'
+extended('message!html'); // 仍按 !html 指令渲染
+extended('missing'); // 💥 编译报错
+```
 
 返回值 `intl` 是可调用的 `IntlShape`：
 
@@ -175,10 +200,12 @@ const intl = intlFactory({
     items: '{count, plural, =0 {No items} one {# item} other {# items}}'
   },
   'zh-CN': {
-    greeting: '你好，{name}！',
-    items: '{count, plural, =0 {没有条目} other {# 个条目}}'
+    'greeting': '你好，{name}！',
+    'items': '{count, plural, =0 {没有条目} other {# 个条目}}'
   }
-}, 'zh-CN');
+}, {
+  locale: 'zh-CN'
+});
 
 intl('greeting', {
   name: 'World'

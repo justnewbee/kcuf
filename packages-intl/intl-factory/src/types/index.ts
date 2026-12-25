@@ -9,10 +9,11 @@ import {
   IntlFn
 } from '@kcuf/intl-factory-core';
 
-export interface IIntlFactoryOptions extends IntlFactoryOptions {
+export interface IIntlFactoryOptions<E extends IntlMessagesBase = never> extends Omit<IntlFactoryOptions<E>, 'extends'> {
   instructionSeparator?: string;
   htmlInstruction?: string;
   linesInstruction?: string;
+  extends?: IntlFn<E> | IIntlFnX<E>;
 }
 
 export interface IIntlInstructions {

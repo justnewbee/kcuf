@@ -70,7 +70,7 @@ As of very complex HTML message, we shall avoid it at design phase.`,
   'html:without_html': 'I have HTML, but no <code>html</code> instruction'
 };
 
-export default intlFactory<typeof localeZhCn>({
+export default intlFactory({
   'zh-CN': localeZhCn,
   'en-US': localeEnUs
 }, {

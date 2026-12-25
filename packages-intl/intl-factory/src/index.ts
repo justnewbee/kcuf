@@ -9,5 +9,6 @@ export type {
 export type {
   IntlMessagesBase,
   IntlMessagesMap,
+  IntlMessagesMerge,
   IntlValues
 } from '@kcuf/intl-factory-core';

@@ -52,7 +52,7 @@ other {{name} has # new notifications}}`,
 
 type TMessageId = keyof typeof localeEnUs;
 
-const intl = intlFactory<typeof localeEnUs>({
+const intl = intlFactory({
   'en-US': localeEnUs
 }, {
   locale: 'en-US'
