@@ -4,10 +4,6 @@ import {
 } from '@formatjs/intl';
 import {
   IntlValues,
-  DEFAULT_LOCALE,
-  detectLocale,
-  normalizeLocale,
-  resolveLocale,
   escapeIntlValues
 } from '@kcuf/intl-helper';
 
@@ -19,8 +15,10 @@ import {
   IIntlFn
 } from './types';
 import {
-  resolveMessages,
-  durationFromMilliseconds
+  resolveFactoryLocale,
+  resolveFactoryMessages,
+  durationFromMilliseconds,
+  resolveFactoryDefaultLocale
 } from './util';
 
 /**
@@ -42,22 +40,22 @@ import {
  * });
  * ```
  */
-export default function intlFactory<L extends string, M extends TIntlMessagesBase = TIntlMessagesBase, E extends TIntlMessagesBase = never>(messagesMap: TIntlMessagesMap<L, M>, {
-  locale,
-  defaultLocale,
-  extends: extended
-}: IIntlFactoryOptions<E> = {}): IIntlFn<TIntlMessagesMerge<M, E>> {
-  const normalizedLocale = locale ? normalizeLocale(locale) : detectLocale();
-  const normalizedDefaultLocale = defaultLocale ? resolveLocale(defaultLocale) : DEFAULT_LOCALE;
-  const resolvedMessages = {
-    ...extended?.messages,
-    ...resolveMessages(messagesMap, normalizedLocale, normalizedDefaultLocale)
+export default function intlFactory<
+  L extends string,
+  M extends TIntlMessagesBase = TIntlMessagesBase,
+  E extends TIntlMessagesBase = never
+>(messagesMap: TIntlMessagesMap<L, M>, options: IIntlFactoryOptions<E> = {}): IIntlFn<TIntlMessagesMerge<M, E>> {
+  const locale = resolveFactoryLocale(options);
+  const defaultLocale = resolveFactoryDefaultLocale(options);
+  const messages = {
+    ...options.extends?.messages,
+    ...resolveFactoryMessages(messagesMap, locale, defaultLocale)
   } as TIntlMessagesMerge<M, E>;
   
   const intlCore = createIntl({
-    locale: normalizedLocale,
-    defaultLocale: normalizedDefaultLocale,
-    messages: resolvedMessages
+    locale,
+    defaultLocale,
+    messages
   }, createIntlCache()); // createIntlCache is optional but recommended for it prevents memory leak
   const intl = ((key: keyof TIntlMessagesMerge<M, E>, values?: IntlValues, shouldEscapeValues?: boolean): string => intlCore.formatMessage({
     id: key as string
@@ -73,7 +71,7 @@ export default function intlFactory<L extends string, M extends TIntlMessagesBas
     (intl as unknown as Record<string, unknown>)[k] = intlCore[k as keyof typeof intlCore];
   }
   
-  intl.getOriginalMessage = (key: keyof TIntlMessagesMerge<M, E>): string | undefined => resolvedMessages[key];
+  intl.getOriginalMessage = (key: keyof TIntlMessagesMerge<M, E>): string | undefined => messages[key];
   
   intl.formatDateTime = value => {
     if (value === undefined || value === null) {
@@ -83,14 +81,14 @@ export default function intlFactory<L extends string, M extends TIntlMessagesBas
     return `${intlCore.formatDate(value)} ${intlCore.formatTime(value)}`;
   };
   
-  intl.formatDuration = (value, options) => intlCore.formatDuration(durationFromMilliseconds(value), {
+  intl.formatDuration = (value, formatDurationOptions) => intlCore.formatDuration(durationFromMilliseconds(value), {
     style: 'narrow',
-    ...options
+    ...formatDurationOptions
   });
   
-  intl.formatDurationToParts = (value, options) => intlCore.formatDurationToParts(durationFromMilliseconds(value), {
+  intl.formatDurationToParts = (value, formatDurationToPartsOptions) => intlCore.formatDurationToParts(durationFromMilliseconds(value), {
     style: 'narrow',
-    ...options
+    ...formatDurationToPartsOptions
   });
   
   return intl;
