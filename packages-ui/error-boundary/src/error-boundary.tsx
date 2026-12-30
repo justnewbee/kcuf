@@ -1,8 +1,7 @@
-import {
+import React, {
   ReactNode,
   ErrorInfo,
-  Component,
-  captureOwnerStack
+  Component
 } from 'react';
 
 import {
@@ -26,7 +25,7 @@ export default class ErrorBoundary extends Component<IErrorBoundaryProps, IError
   
   componentDidCatch(error: Error, errorInfo: ErrorInfo): void {
     const componentStack = errorInfo.componentStack;
-    const ownerStack = captureOwnerStack();
+    const ownerStack = typeof React.captureOwnerStack === 'function' ? React.captureOwnerStack() : null; // captureOwnerStack only available in development build
     
     this.setState({
       caught: {
