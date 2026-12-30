@@ -32,7 +32,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@formatjs/intl": "^6.2.3",
+    "@formatjs/intl": "^6.2.4",
     "@kcuf/intl-helper": "workspace:^"
   },
   "devDependencies": {
@@ -43,7 +43,7 @@
     "@babel/preset-typescript": "^7.29.7",
     "@kcuf/ts-config": "workspace:^",
     "@vitest/coverage-v8": "^5.1.2",
-    "rimraf": "^6.1.6",
+    "rimraf": "^6.1.7",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
